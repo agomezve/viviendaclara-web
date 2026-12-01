@@ -12,6 +12,10 @@ export const MIN_TASACIONES = 25;
  * a noindex para que Google y AdSense vean solo las fichas con más datos. Siguen publicadas y enlazadas.
  */
 export const TASACIONES_INDEXAR = 50;
+// 1-dic-2026: se quita la regla de las 50 tasaciones. En 90 días solo 40 URL de la web tuvieron alguna
+// impresión, y las fichas de municipios que no son capital ni tienen impresiones no aportan tráfico.
+// Se indexan solo las capitales (con 25 tasaciones) y los municipios con impresiones. TASACIONES_INDEXAR
+// se deja por si se vuelve a usar.
 
 /** Capitales de provincia: se indexan con el mínimo de 25 tasaciones aunque no lleguen a 50. */
 export const CAPITALES = [
@@ -38,6 +42,5 @@ export const CON_IMPRESIONES = [
 export const municipioIndexable = (m) => {
   const t = m.compra?.tasaciones ?? 0;
   if (CON_IMPRESIONES.includes(m.slug)) return true;
-  if (t >= TASACIONES_INDEXAR) return true;
   return t >= MIN_TASACIONES && CAPITALES.includes(m.slug);
 };
