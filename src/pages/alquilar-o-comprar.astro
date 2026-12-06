@@ -7,7 +7,7 @@ import Herramientas from '../components/Herramientas.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
 import Autor from '../components/Autor.astro';
-import { EURIBOR, FUENTES, IMPUESTOS, MUNICIPIOS, SUPERFICIE_REFERENCIA, provincia, mesLegible } from '../lib/datos';
+import { TIPO_HIPOTECAS, ANUNCIOS, FUENTES, IMPUESTOS, MUNICIPIOS, SUPERFICIE_REFERENCIA, provincia, mesLegible, anuncios } from '../lib/datos';
 import { porcentaje } from '../lib/calculos';
 
 const titulo = '¿Me compensa más alquilar o comprar?';
@@ -16,7 +16,13 @@ const datos = {
   impuestos: IMPUESTOS.comunidades,
   iva: IMPUESTOS.ivaViviendaNueva,
   superficie: SUPERFICIE_REFERENCIA,
-  ciudades: MUNICIPIOS.map((m) => ({ s: m.slug, n: m.nombre, p: provincia(m.provincia).nombre, c: m.ccaa, am: m.alquiler?.mes ?? null, cm2: m.compra.m2 })),
+  // Mismo piso para los dos lados: alquiler y compra de SUPERFICIE_REFERENCIA m², al precio de los anuncios de hoy
+  // (Fotocasa). Si falta, el dato oficial: alquiler de los contratos de 2024 por m² y valor tasado.
+  ciudades: MUNICIPIOS.map((m) => {
+    const an = anuncios(m.ine);
+    const am2 = an?.alquiler?.m2 ?? m.alquiler?.m2 ?? null;
+    return { s: m.slug, n: m.nombre, p: provincia(m.provincia).nombre, c: m.ccaa, am: am2 != null ? Math.round(am2 * SUPERFICIE_REFERENCIA) : null, cm2: an?.compra?.m2 ?? m.compra.m2 };
+  }),
 };
 
 const preguntas = [
@@ -52,7 +58,7 @@ const preguntas = [
           <label for="ciudad" class="etiqueta">Rellenar con los datos de una ciudad (opcional)</label>
           <input id="ciudad" type="text" class="entrada" placeholder="Escribe tu ciudad" spellcheck="false" data-ciudad />
           <ul data-sugerencias hidden class="absolute inset-x-4 top-full z-30 -mt-2 max-h-72 overflow-auto rounded-xl border border-slate-200 bg-white shadow-xl"></ul>
-          <span class="ayuda">Pone el alquiler mediano y el precio de un piso de {SUPERFICIE_REFERENCIA} m² de esa ciudad. Luego puedes cambiarlos.</span>
+          <span class="ayuda">Pone el alquiler y el precio de un mismo piso de {SUPERFICIE_REFERENCIA} m² según los anuncios de {mesLegible(ANUNCIOS.mes)} (Fotocasa; si no hay, el dato oficial). Luego puedes cambiarlos.</span>
         </div>
 
         <div class="grid gap-4 sm:grid-cols-2">
@@ -84,13 +90,13 @@ const preguntas = [
           </div>
           <div>
             <label for="interes" class="etiqueta">Interés</label>
-            <div class="con-sufijo"><input id="interes" name="interes" type="number" min="0" step="0.01" class="entrada" value={EURIBOR.valor} /><span class="sufijo">%</span></div>
+            <div class="con-sufijo"><input id="interes" name="interes" type="number" min="0" step="0.01" class="entrada" value={TIPO_HIPOTECAS.valor} /><span class="sufijo">%</span></div>
           </div>
           <div>
             <label for="plazo" class="etiqueta">Plazo</label>
             <div class="con-sufijo"><input id="plazo" name="plazo" type="number" min="1" max="40" step="1" class="entrada" value="30" /><span class="sufijo">años</span></div>
           </div>
-          <span class="ayuda sm:col-span-3">El interés empieza con el Euríbor de {mesLegible(EURIBOR.mes)} sin diferencial: pon el de tu oferta.</span>
+          <span class="ayuda sm:col-span-3">El interés empieza con el tipo medio de las hipotecas nuevas en España en {mesLegible(TIPO_HIPOTECAS.mes)} (BCE): pon el de tu oferta.</span>
         </fieldset>
 
         <fieldset class="grid gap-4 border-t border-slate-200 pt-5 sm:grid-cols-2">
