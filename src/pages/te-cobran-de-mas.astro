@@ -6,17 +6,22 @@ import Herramientas from '../components/Herramientas.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
 import Autor from '../components/Autor.astro';
-import { FUENTES, PROVINCIAS } from '../lib/datos';
+import { FUENTES, PROVINCIAS, ANUNCIOS, mesLegible } from '../lib/datos';
 import alquileres from '../../public/datos/alquiler-municipios.json';
 
 const titulo = '¿Te cobran de más por el alquiler?';
 const breadcrumbs = [{ name: 'Herramientas', href: '/herramientas' }, { name: '¿Te cobran de más?' }];
 const provincias = Object.fromEntries(PROVINCIAS.map((p) => [p.codigo, p.nombre]));
+// €/m² que piden hoy los anuncios (Fotocasa), por código INE: para no tratar como «caro» un contrato nuevo a precio de mercado.
+const anunciosAlquiler = {
+  mes: mesLegible(ANUNCIOS.mes),
+  m2: Object.fromEntries(Object.entries(ANUNCIOS.municipios).flatMap(([ine, v]) => (v.alquiler?.m2 ? [[ine, v.alquiler.m2]] : []))),
+};
 
 const preguntas = [
   {
     q: '¿De dónde salen los precios de referencia?',
-    a: `Del Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI) del Ministerio de Vivienda. Recoge los contratos de alquiler de pisos declarados a Hacienda en ${FUENTES.alquiler.periodo}: para cada municipio da el precio por m² que paga el 25 % más barato, la mitad y el 25 % más caro.`,
+    a: `Del Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI) del Ministerio de Vivienda. Recoge los contratos de alquiler de pisos declarados a Hacienda en ${FUENTES.alquiler.periodo}: para cada municipio da el precio por m² que paga el 25 % más barato, la mitad y el 25 % más caro. Como muchos de esos contratos son antiguos, en los municipios grandes lo comparamos también con lo que piden hoy los anuncios (índice de Fotocasa, ${mesLegible(ANUNCIOS.mes)}).`,
   },
   {
     q: 'Si pago más que la mayoría, ¿es ilegal?',
@@ -83,7 +88,7 @@ const preguntas = [
           </dl>
           <p data-detalle class="mt-4 leading-relaxed text-slate-700"></p>
           <p class="fuente mt-4">
-            Contratos de alquiler de pisos de {FUENTES.alquiler.periodo} declarados a Hacienda (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI, Ministerio de Vivienda</a>). Los alquileres han podido cambiar desde entonces.
+            Contratos de alquiler de pisos de {FUENTES.alquiler.periodo} declarados a Hacienda (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI, Ministerio de Vivienda</a>). Precio de los anuncios: <a href={ANUNCIOS.url} rel="noopener" target="_blank">índice inmobiliario de Fotocasa</a> ({mesLegible(ANUNCIOS.mes)}), en los municipios grandes.
           </p>
         </section>
       </div>
@@ -95,6 +100,7 @@ const preguntas = [
     <Autor />
   </div>
   <script type="application/json" id="datos-provincias" set:html={JSON.stringify(provincias)} />
+  <script type="application/json" id="datos-anuncios" set:html={JSON.stringify(anunciosAlquiler)} />
 </BaseLayout>
 
 <script>
@@ -105,6 +111,7 @@ const preguntas = [
   const raiz = document.querySelector<HTMLElement>('[data-cobran]')!;
   const form = raiz.querySelector('form')!;
   const provincias = leeDatos<Record<string, string>>('datos-provincias');
+  const anuncios = leeDatos<{ mes: string; m2: Record<string, number> }>('datos-anuncios');
   const $ = <T extends HTMLElement>(s: string) => raiz.querySelector<T>(s)!;
   const input = $<HTMLInputElement>('[data-municipio]');
   let filas: Fila[] = [];
@@ -138,7 +145,8 @@ const preguntas = [
     $('[data-res]').hidden = !hay;
     if (!hay || !elegido) return;
 
-    const [, nombre, med, p25, p75, mes, sup, viviendas] = elegido;
+    const [ine, nombre, med, p25, p75, mes, sup, viviendas] = elegido;
+    const anuncio = anuncios.m2[ine] ?? null;
     const tuyo = renta / m2;
     const bajo = p25 ?? med;
     const alto = p75 ?? med;
@@ -152,17 +160,28 @@ const preguntas = [
       veredicto = `Pagas mucho más que lo normal en ${nombre}.`;
       color = 'bg-amber-50 text-amber-900';
     } else if (tuyo > alto) {
-      veredicto = `Pagas más que 3 de cada 4 inquilinos de ${nombre}.`;
+      veredicto = p75 ? `Pagas más que 3 de cada 4 inquilinos de ${nombre}.` : `Pagas más que la mediana de ${nombre}.`;
       color = 'bg-amber-50 text-amber-900';
     } else if (tuyo >= bajo) {
       veredicto = `Tu alquiler está dentro de lo normal en ${nombre}.`;
       color = 'bg-teal-50 text-teal-900';
     } else if (tuyo >= bajo * 0.7) {
-      veredicto = `Pagas menos que 3 de cada 4 inquilinos de ${nombre}. Buen precio.`;
+      veredicto = p25 ? `Pagas menos que 3 de cada 4 inquilinos de ${nombre}. Buen precio.` : `Pagas menos que la mediana de ${nombre}. Buen precio.`;
       color = 'bg-sky-50 text-sky-900';
     } else {
       veredicto = `Es mucho más barato de lo normal en ${nombre}. Si aún no has firmado, revisa que no sea una estafa.`;
       color = 'bg-rose-50 text-rose-900';
+    }
+    // Un contrato nuevo se firma a precio de anuncio: si está en línea con los anuncios de hoy, no es «caro».
+    if (anuncio && tuyo > alto) {
+      if (tuyo <= anuncio * 1.1) {
+        veredicto = `Pagas más que la mayoría de los contratos de 2024 en ${nombre}, pero está en línea con lo que piden hoy los anuncios.`;
+        color = 'bg-teal-50 text-teal-900';
+      } else if (tuyo > anuncio * 1.25) {
+        veredicto = `Pagas mucho más que lo normal en ${nombre}, incluso por encima de lo que piden hoy los anuncios.`;
+      } else {
+        veredicto = `Pagas algo más de lo que piden hoy los anuncios en ${nombre}.`;
+      }
     }
     const ver = $('[data-veredicto]');
     ver.className = `rounded-2xl p-5 text-lg font-bold ${color}`;
@@ -177,7 +196,10 @@ const preguntas = [
       `Pagas ${decimal2(tuyo)} €/m² al mes. Al precio mediano, un piso de ${miles(m2)} m² en ${nombre} costaría ${euros(normal)} al mes` +
       (renta > normal ? `: pagas ${euros(renta - normal)} más.` : `: pagas ${euros(normal - renta)} menos.`) +
       (mes ? ` El alquiler mediano es de ${euros(mes)} al mes${sup ? ` por ${miles(sup)} m²` : ''}` : '') +
-      (viviendas ? `, con ${miles(viviendas)} pisos alquilados en los datos.` : '.');
+      (viviendas ? `, con ${miles(viviendas)} pisos alquilados en los datos.` : '.') +
+      (anuncio
+        ? ` Hoy los anuncios piden ${decimal2(anuncio)} €/m² (${anuncios.mes}): ${euros(anuncio * m2)} al mes por ${miles(m2)} m². Los contratos de 2024 incluyen muchos firmados hace años, por eso salen más baratos.`
+        : ' No tenemos el precio de los anuncios de hoy en este municipio: ten en cuenta que los alquileres han subido desde 2024.');
   }
 
   form.addEventListener('input', calcula);

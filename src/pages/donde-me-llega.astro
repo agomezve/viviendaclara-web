@@ -7,7 +7,7 @@ import Herramientas from '../components/Herramientas.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
 import Autor from '../components/Autor.astro';
-import { FUENTES, MUNICIPIOS, indiceBuscador } from '../lib/datos';
+import { FUENTES, MUNICIPIOS, ANUNCIOS, indiceBuscador, mesLegible } from '../lib/datos';
 
 const titulo = '¿Dónde me llega el dinero para vivir?';
 const breadcrumbs = [{ name: 'Herramientas', href: '/herramientas' }, { name: '¿Dónde me llega?' }];
@@ -16,11 +16,11 @@ const datos = indiceBuscador();
 const preguntas = [
   {
     q: '¿Cómo se calcula si me llega?',
-    a: 'Multiplicamos los metros que necesitas por el precio mediano del metro cuadrado de cada municipio: el de los contratos de alquiler declarados a Hacienda o el valor tasado medio si quieres comprar. Si el resultado es igual o menor que tu presupuesto, el municipio aparece en la lista.',
+    a: `Multiplicamos los metros que necesitas por el precio por m² que piden hoy los anuncios en cada municipio (índice de Fotocasa, ${mesLegible(ANUNCIOS.mes)}). Si el resultado es igual o menor que tu presupuesto, el municipio aparece en la lista. En los pocos municipios sin ese dato usamos el oficial (contratos de alquiler de 2024 o valor tasado) y lo marcamos.`,
   },
   {
     q: '¿Significa que encontraré piso a ese precio?',
-    a: 'Significa que tu presupuesto da para un piso normal de esos metros en ese municipio. Dentro de cada ciudad hay barrios mucho más caros y más baratos, y los anuncios de hoy pueden estar por encima de los datos oficiales.',
+    a: 'Significa que tu presupuesto da para un piso medio de esos metros en ese municipio, al precio de los anuncios. Dentro de cada ciudad hay barrios mucho más caros y más baratos, y el precio final se puede negociar.',
   },
   {
     q: '¿Por qué no sale mi pueblo?',
@@ -90,7 +90,7 @@ const preguntas = [
         </div>
       </div>
       <p class="fuente">
-        Alquiler: mediana del €/m² de los contratos de pisos de {FUENTES.alquiler.periodo} (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI</a>). Compra: valor tasado medio del {FUENTES.compra.periodo} (<a href={FUENTES.compra.url} rel="noopener" target="_blank">Ministerio de Vivienda</a>). Precio estimado = metros × precio mediano del m².
+        Precio por m² que piden los anuncios en {mesLegible(ANUNCIOS.mes)} (<a href={ANUNCIOS.url} rel="noopener" target="_blank">índice inmobiliario de Fotocasa</a>). Si un municipio no lo tiene (marcado con «dato oficial»): alquiler, mediana de los contratos de {FUENTES.alquiler.periodo} (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI</a>), y compra, valor tasado medio del {FUENTES.compra.periodo} (<a href={FUENTES.compra.url} rel="noopener" target="_blank">Ministerio de Vivienda</a>). Precio estimado = metros × precio del m².
       </p>
     </div>
 
@@ -131,8 +131,13 @@ const preguntas = [
 
     const candidatos = lista
       .filter((m) => !ccaa || m.c === ccaa)
-      .map((m) => ({ m, precio: (op === 'compra' ? m.cm2 : m.am2) != null ? (op === 'compra' ? m.cm2! : m.am2!) * m2 : null }))
-      .filter((x): x is { m: EntradaBuscador; precio: number } => x.precio != null);
+      .map((m) => {
+        const anuncio = op === 'compra' ? m.ac2 : m.aa2;
+        const oficial = op === 'compra' ? m.cm2 : m.am2;
+        const pm2 = anuncio ?? oficial;
+        return { m, precio: pm2 != null ? pm2 * m2 : null, oficial: anuncio == null };
+      })
+      .filter((x): x is { m: EntradaBuscador; precio: number; oficial: boolean } => x.precio != null);
     const llegan = candidatos.filter((x) => x.precio <= max).sort((a, b) => b.precio - a.precio);
     const total = candidatos.length;
 
@@ -141,7 +146,7 @@ const preguntas = [
       ? `Te llega en ${llegan.length} de ${total} municipios para ${op === 'compra' ? 'comprar' : 'alquilar'} un piso de ${m2} m².`
       : `Con ${euros(max)}${sufijo} no llega para ${m2} m² en ninguno de los ${total} municipios. Prueba con menos metros o más presupuesto.`;
 
-    const filas = llegan.slice(0, mostrados).map(({ m, precio }) => {
+    const filas = llegan.slice(0, mostrados).map(({ m, precio, oficial }) => {
       const tr = document.createElement('tr');
       const url = urlIdealista(m.id, { operacion: op, max });
       tr.innerHTML = `<td><a class="font-semibold text-slate-900 hover:text-teal-700"></a><span class="block text-xs text-slate-500"></span></td>
@@ -151,7 +156,7 @@ const preguntas = [
       const enlaces = tr.querySelectorAll('a');
       enlaces[0].href = `/vivienda/${m.s}`;
       enlaces[0].textContent = m.n;
-      tr.querySelector('span')!.textContent = m.p;
+      tr.querySelector('span')!.textContent = oficial ? `${m.p} · dato oficial` : m.p;
       enlaces[1].href = url;
       return tr;
     });

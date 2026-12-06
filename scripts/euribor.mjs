@@ -7,6 +7,25 @@ import { readFile, writeFile } from 'node:fs/promises';
 const API =
   'https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA?lastNObservations=13&format=csvdata';
 const DESTINO = new URL('../src/data/euribor.json', import.meta.url);
+// Tipo medio de las hipotecas nuevas para comprar vivienda en España (BCE, datos del Banco de España).
+// Es el tipo por defecto de «¿Cuánto puedo pagar?»: el Euríbor solo no es lo que cobra un banco.
+const API_HIPOTECAS =
+  'https://data-api.ecb.europa.eu/service/data/MIR/M.ES.B.A2C.A.R.A.2250.EUR.N?lastNObservations=1&format=csvdata';
+
+async function hipotecasNuevas() {
+  const res = await fetch(API_HIPOTECAS, { signal: AbortSignal.timeout(30_000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const [cab, fila] = (await res.text()).trim().split(/\r?\n/).map((l) => l.split(','));
+  const mes = fila?.[cab.indexOf('TIME_PERIOD')];
+  const valor = Number(fila?.[cab.indexOf('OBS_VALUE')]);
+  if (!/^\d{4}-\d{2}$/.test(mes ?? '') || !Number.isFinite(valor)) throw new Error('Respuesta sin datos');
+  return {
+    valor,
+    mes,
+    fuente: 'Banco Central Europeo · Tipo de interés de los préstamos nuevos para compra de vivienda en España',
+    url: 'https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.ES.B.A2C.A.R.A.2250.EUR.N',
+  };
+}
 
 async function descargar() {
   const res = await fetch(API, { signal: AbortSignal.timeout(30_000) });
@@ -24,6 +43,15 @@ async function descargar() {
   return serie;
 }
 
+const previoJson = JSON.parse((await readFile(DESTINO, 'utf8').catch(() => 'null')) ?? 'null');
+let hipotecas = previoJson?.hipotecasNuevas ?? null;
+try {
+  hipotecas = await hipotecasNuevas();
+  console.log(`Hipotecas nuevas ${hipotecas.mes}: ${hipotecas.valor} %`);
+} catch (err) {
+  console.warn(`No se pudo descargar el tipo de las hipotecas nuevas (${err.message}); se usa el último guardado.`);
+}
+
 try {
   const serie = await descargar();
   const ultimo = serie.at(-1);
@@ -34,6 +62,7 @@ try {
     fuente: 'Banco Central Europeo · Euríbor a 1 año, media mensual',
     url: 'https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA',
     descargado: new Date().toISOString(),
+    hipotecasNuevas: hipotecas,
   };
   await writeFile(DESTINO, JSON.stringify(datos, null, 1) + '\n');
   console.log(`Euríbor ${datos.mes}: ${datos.valor} %`);
@@ -44,4 +73,5 @@ try {
     process.exit(1);
   }
   console.warn(`No se pudo descargar el Euríbor (${err.message}); se usa el último guardado.`);
+  if (hipotecas && !previoJson.hipotecasNuevas) await writeFile(DESTINO, JSON.stringify({ ...previoJson, hipotecasNuevas: hipotecas }, null, 1) + '\n');
 }

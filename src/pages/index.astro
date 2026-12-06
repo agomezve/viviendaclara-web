@@ -10,10 +10,10 @@ import Autor from '../components/Autor.astro';
 import Icono from '../components/Icono.astro';
 import { SITE } from '../config/site';
 import { GUIAS } from '../data/guias';
-import { FUENTES, MUNICIPIOS, EURIBOR, SUPERFICIE_REFERENCIA, indiceBuscador, indiceProvincias, provincia, mesLegible } from '../lib/datos';
+import { FUENTES, MUNICIPIOS, EURIBOR, SUPERFICIE_REFERENCIA, ANUNCIOS, indiceBuscador, indiceProvincias, provincia, mesLegible } from '../lib/datos';
 import { euros, porcentaje, miles } from '../lib/calculos';
 
-const datos = { municipios: indiceBuscador(), provincias: indiceProvincias(), superficie: SUPERFICIE_REFERENCIA };
+const datos = { municipios: indiceBuscador(), provincias: indiceProvincias(), superficie: SUPERFICIE_REFERENCIA, mesAnuncios: mesLegible(ANUNCIOS.mes) };
 const nacional = FUENTES.compra.nacional;
 
 // Las ciudades con más contratos de alquiler declarados
@@ -112,7 +112,7 @@ const preguntas = [
                 <span data-r-cifra-texto class="mt-1 block text-sm text-teal-900"></span>
               </p>
               <div data-r-barra hidden class="mt-5">
-                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Dónde queda tu presupuesto</p>
+                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Tu presupuesto frente a los contratos de 2024</p>
                 <div class="relative mt-6 h-3 rounded-full bg-slate-200">
                   <div data-b-rango class="absolute inset-y-0 rounded-full bg-teal-200"></div>
                   <div data-b-mediana class="absolute -top-1 h-5 w-0.5 -translate-x-1/2 bg-teal-700"></div>

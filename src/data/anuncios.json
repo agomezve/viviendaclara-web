@@ -1,0 +1,4069 @@
+{
+ "_nota": "Precio medio que piden los anuncios (no es lo que se firma). Índice inmobiliario de Fotocasa, copiado de sus páginas públicas con scripts/anuncios.mjs.",
+ "fuente": "Fotocasa · Índice inmobiliario",
+ "url": "https://www.fotocasa.es/es/indice-precio-vivienda/espana/todas-las-zonas",
+ "descargado": "2026-12-06",
+ "mes": "2026-11",
+ "municipios": {
+  "10037": {
+   "nombre": "Cáceres Capital",
+   "slug": "caceres-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.1,
+    "m2Anterior": 8.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1629.88,
+    "m2Anterior": 1544.56
+   }
+  },
+  "10148": {
+   "nombre": "Plasencia",
+   "slug": "plasencia",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.2,
+    "m2Anterior": 7.17
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1209.53,
+    "m2Anterior": 1138.17
+   }
+  },
+  "11004": {
+   "nombre": "Algeciras",
+   "slug": "algeciras",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.09,
+    "m2Anterior": 8.35
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1426.84,
+    "m2Anterior": 1285.34
+   }
+  },
+  "11006": {
+   "nombre": "Arcos de la Frontera",
+   "slug": "arcos-de-la-frontera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.55,
+    "m2Anterior": 5.46
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1319.48,
+    "m2Anterior": 1147.99
+   }
+  },
+  "11012": {
+   "nombre": "Cádiz Capital",
+   "slug": "cadiz-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.31,
+    "m2Anterior": 12.36
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3333.33,
+    "m2Anterior": 2975.21
+   }
+  },
+  "11015": {
+   "nombre": "Chiclana de la Frontera",
+   "slug": "chiclana-de-la-frontera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.29,
+    "m2Anterior": 9.5
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2204.82,
+    "m2Anterior": 2122.05
+   }
+  },
+  "11020": {
+   "nombre": "Jerez de la Frontera",
+   "slug": "jerez-de-la-frontera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.18,
+    "m2Anterior": 10.33
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1864.54,
+    "m2Anterior": 1724.48
+   }
+  },
+  "11022": {
+   "nombre": "La Línea de la Concepción",
+   "slug": "la-linea-de-la-concepcion",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.11,
+    "m2Anterior": 10.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1814.18,
+    "m2Anterior": 1281.98
+   }
+  },
+  "11027": {
+   "nombre": "El Puerto de Santa María",
+   "slug": "el-puerto-de-santa-maria",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.71,
+    "m2Anterior": 10.54
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2370.37,
+    "m2Anterior": 2246.78
+   }
+  },
+  "11028": {
+   "nombre": "Puerto Real",
+   "slug": "puerto-real",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.95,
+    "m2Anterior": 9.22
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2146.29,
+    "m2Anterior": 1773.81
+   }
+  },
+  "11030": {
+   "nombre": "Rota",
+   "slug": "rota",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.62,
+    "m2Anterior": 11.17
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3020.13,
+    "m2Anterior": 3084.8
+   }
+  },
+  "11031": {
+   "nombre": "San Fernando",
+   "slug": "san-fernando",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.71,
+    "m2Anterior": 9.36
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1991.04,
+    "m2Anterior": 1879.06
+   }
+  },
+  "11032": {
+   "nombre": "Sanlúcar de Barrameda",
+   "slug": "sanlucar-de-barrameda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.48,
+    "m2Anterior": 8.57
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2152.53,
+    "m2Anterior": 2056.83
+   }
+  },
+  "11033": {
+   "nombre": "San Roque",
+   "slug": "san-roque",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.2,
+    "m2Anterior": 9.26
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1664.18,
+    "m2Anterior": 1538.79
+   }
+  },
+  "12027": {
+   "nombre": "Benicarló",
+   "slug": "benicarlo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.2,
+    "m2Anterior": 8.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1699.18,
+    "m2Anterior": 1550.24
+   }
+  },
+  "12084": {
+   "nombre": "Onda",
+   "slug": "onda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.88,
+    "m2Anterior": 7.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1046.7,
+    "m2Anterior": 1008.87
+   }
+  },
+  "12126": {
+   "nombre": "La Vall d'Uixó",
+   "slug": "la-vall-d-uixo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.79,
+    "m2Anterior": 6.47
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 921.43,
+    "m2Anterior": 819.29
+   }
+  },
+  "12135": {
+   "nombre": "Vila-real",
+   "slug": "vilareal",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.77,
+    "m2Anterior": 7.33
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1210.34,
+    "m2Anterior": 1060.56
+   }
+  },
+  "12138": {
+   "nombre": "Vinaròs",
+   "slug": "vinaros",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.07,
+    "m2Anterior": 8.08
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1823.14,
+    "m2Anterior": 1669.37
+   }
+  },
+  "13005": {
+   "nombre": "Alcázar de San Juan",
+   "slug": "alcazar-de-san-juan",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.91,
+    "m2Anterior": 7.52
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 910.24,
+    "m2Anterior": 827
+   }
+  },
+  "13034": {
+   "nombre": "Ciudad Real Capital",
+   "slug": "ciudad-real-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.16,
+    "m2Anterior": 7.48
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1754.49,
+    "m2Anterior": 1478.82
+   }
+  },
+  "13071": {
+   "nombre": "Puertollano",
+   "slug": "puertollano",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.92,
+    "m2Anterior": 6.32
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 851.25,
+    "m2Anterior": 725.74
+   }
+  },
+  "13082": {
+   "nombre": "Tomelloso",
+   "slug": "tomelloso",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.72,
+    "m2Anterior": 6.07
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 692.96,
+    "m2Anterior": 681.75
+   }
+  },
+  "13087": {
+   "nombre": "Valdepeñas",
+   "slug": "valdepenas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.52,
+    "m2Anterior": 6.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 808.18,
+    "m2Anterior": 705.38
+   }
+  },
+  "14021": {
+   "nombre": "Córdoba Capital",
+   "slug": "cordoba-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.42,
+    "m2Anterior": 8.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1750.99,
+    "m2Anterior": 1632.16
+   }
+  },
+  "14038": {
+   "nombre": "Lucena",
+   "slug": "lucena",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.22,
+    "m2Anterior": 6.3
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1147.09,
+    "m2Anterior": 1013.52
+   }
+  },
+  "14056": {
+   "nombre": "Puente Genil",
+   "slug": "puente-genil",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.25,
+    "m2Anterior": 8.57
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 820.58,
+    "m2Anterior": 791.58
+   }
+  },
+  "15002": {
+   "nombre": "Ames",
+   "slug": "ames",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.07,
+    "m2Anterior": 9.05
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2236.84,
+    "m2Anterior": 1830.65
+   }
+  },
+  "15005": {
+   "nombre": "Arteixo",
+   "slug": "arteixo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.08,
+    "m2Anterior": 8.71
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1300.89,
+    "m2Anterior": 1652.21
+   }
+  },
+  "15019": {
+   "nombre": "Carballo",
+   "slug": "carballo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.35,
+    "m2Anterior": 6.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 918.5,
+    "m2Anterior": 929.75
+   }
+  },
+  "15030": {
+   "nombre": "A Coruña Capital",
+   "slug": "a-coruna-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.22,
+    "m2Anterior": 11.25
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3149.35,
+    "m2Anterior": 3124.25
+   }
+  },
+  "15031": {
+   "nombre": "Culleredo",
+   "slug": "culleredo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.78,
+    "m2Anterior": 8.85
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2170.62,
+    "m2Anterior": 1781.77
+   }
+  },
+  "15036": {
+   "nombre": "Ferrol",
+   "slug": "ferrol",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.75,
+    "m2Anterior": 8.29
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1368.78,
+    "m2Anterior": 1096.06
+   }
+  },
+  "15054": {
+   "nombre": "Narón",
+   "slug": "naron",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.6,
+    "m2Anterior": 6.8
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1170.51,
+    "m2Anterior": 928.88
+   }
+  },
+  "15058": {
+   "nombre": "Oleiros",
+   "slug": "oleiros",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.3,
+    "m2Anterior": 11.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2529.48,
+    "m2Anterior": 2200.03
+   }
+  },
+  "15073": {
+   "nombre": "Ribeira",
+   "slug": "ribeira",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.42,
+    "m2Anterior": 7.82
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1551.31,
+    "m2Anterior": 1473.35
+   }
+  },
+  "15078": {
+   "nombre": "Santiago de Compostela",
+   "slug": "santiago-de-compostela",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.91,
+    "m2Anterior": 10.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2142.86,
+    "m2Anterior": 1819.11
+   }
+  },
+  "16078": {
+   "nombre": "Cuenca Capital",
+   "slug": "cuenca-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.83,
+    "m2Anterior": 8.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1725.61,
+    "m2Anterior": 1533.95
+   }
+  },
+  "17023": {
+   "nombre": "Blanes",
+   "slug": "blanes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.3,
+    "m2Anterior": 12.63
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2129.02,
+    "m2Anterior": 1933.85
+   }
+  },
+  "17066": {
+   "nombre": "Figueres",
+   "slug": "figueres",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.71,
+    "m2Anterior": 8.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1781.17,
+    "m2Anterior": 1631.67
+   }
+  },
+  "17079": {
+   "nombre": "Girona Capital",
+   "slug": "girona-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.61,
+    "m2Anterior": 14.08
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2901.83,
+    "m2Anterior": 2617.36
+   }
+  },
+  "17095": {
+   "nombre": "Lloret de Mar",
+   "slug": "lloret-de-mar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.63,
+    "m2Anterior": 13.78
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2624.01,
+    "m2Anterior": 2387.48
+   }
+  },
+  "17114": {
+   "nombre": "Olot",
+   "slug": "olot",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.13,
+    "m2Anterior": 12.77
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1670.55,
+    "m2Anterior": 1922.99
+   }
+  },
+  "17155": {
+   "nombre": "Salt",
+   "slug": "salt",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.24,
+    "m2Anterior": 14.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1377.23,
+    "m2Anterior": 1233.92
+   }
+  },
+  "18017": {
+   "nombre": "Almuñécar",
+   "slug": "almunecar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.35,
+    "m2Anterior": 11.11
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3444.44,
+    "m2Anterior": 3046.3
+   }
+  },
+  "18087": {
+   "nombre": "Granada Capital",
+   "slug": "granada-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.6,
+    "m2Anterior": 10.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2753.32,
+    "m2Anterior": 2648.19
+   }
+  },
+  "18140": {
+   "nombre": "Motril",
+   "slug": "motril",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.55,
+    "m2Anterior": 7.74
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1793.47,
+    "m2Anterior": 1654.99
+   }
+  },
+  "19046": {
+   "nombre": "Azuqueca de Henares",
+   "slug": "azuqueca-de-henares",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.39,
+    "m2Anterior": 12.52
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2021.39,
+    "m2Anterior": 2059.23
+   }
+  },
+  "19130": {
+   "nombre": "Guadalajara Capital",
+   "slug": "guadalajara-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.33,
+    "m2Anterior": 10.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2160.95,
+    "m2Anterior": 2088.96
+   }
+  },
+  "20030": {
+   "nombre": "Eibar",
+   "slug": "eibar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.16,
+    "m2Anterior": 18.51
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2412.52,
+    "m2Anterior": 2349.56
+   }
+  },
+  "20045": {
+   "nombre": "Irun",
+   "slug": "irun",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.62,
+    "m2Anterior": 14.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3486.84,
+    "m2Anterior": 3132.09
+   }
+  },
+  "20067": {
+   "nombre": "Errenteria",
+   "slug": "errenteria",
+   "alquiler": {
+    "mes": "2026-10",
+    "m2": 11.26,
+    "m2Anterior": 8.96
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3820.51,
+    "m2Anterior": 3322.89
+   }
+  },
+  "21041": {
+   "nombre": "Huelva Capital",
+   "slug": "huelva-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.6,
+    "m2Anterior": 9.34
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1625.64,
+    "m2Anterior": 1518.75
+   }
+  },
+  "21044": {
+   "nombre": "Lepe",
+   "slug": "lepe",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.62,
+    "m2Anterior": 10.46
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1213.26,
+    "m2Anterior": 1125.48
+   }
+  },
+  "22125": {
+   "nombre": "Huesca Capital",
+   "slug": "huesca-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.96,
+    "m2Anterior": 10.09
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1606.56,
+    "m2Anterior": 1444.23
+   }
+  },
+  "23005": {
+   "nombre": "Andújar",
+   "slug": "andujar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 5.61,
+    "m2Anterior": 4.93
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 850.67,
+    "m2Anterior": 811.54
+   }
+  },
+  "23050": {
+   "nombre": "Jaén Capital",
+   "slug": "jaen-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.68,
+    "m2Anterior": 7.81
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1429.04,
+    "m2Anterior": 1310.72
+   }
+  },
+  "23055": {
+   "nombre": "Linares",
+   "slug": "linares",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.39,
+    "m2Anterior": 5.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 917.88,
+    "m2Anterior": 823.14
+   }
+  },
+  "23092": {
+   "nombre": "Úbeda",
+   "slug": "ubeda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.73,
+    "m2Anterior": 6.01
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 836.14,
+    "m2Anterior": 829.79
+   }
+  },
+  "24089": {
+   "nombre": "León Capital",
+   "slug": "leon-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.59,
+    "m2Anterior": 8.44
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2392.17,
+    "m2Anterior": 1945.5
+   }
+  },
+  "24115": {
+   "nombre": "Ponferrada",
+   "slug": "ponferrada",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.47,
+    "m2Anterior": 7.42
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 969.87,
+    "m2Anterior": 870.87
+   }
+  },
+  "24142": {
+   "nombre": "San Andrés del Rabanedo",
+   "slug": "san-andres-del-rabanedo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.37,
+    "m2Anterior": 8.22
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1317.58,
+    "m2Anterior": 1205.25
+   }
+  },
+  "25120": {
+   "nombre": "Lleida Capital",
+   "slug": "lleida-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.75,
+    "m2Anterior": 8.72
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1602.54,
+    "m2Anterior": 1460.86
+   }
+  },
+  "26089": {
+   "nombre": "Logroño",
+   "slug": "logrono",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.32,
+    "m2Anterior": 9.59
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2309.52,
+    "m2Anterior": 2132.85
+   }
+  },
+  "27028": {
+   "nombre": "Lugo Capital",
+   "slug": "lugo-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.44,
+    "m2Anterior": 8.35
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1501.64,
+    "m2Anterior": 1396.77
+   }
+  },
+  "28005": {
+   "nombre": "Alcalá de Henares",
+   "slug": "alcala-de-henares",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.43,
+    "m2Anterior": 13.27
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2903.33,
+    "m2Anterior": 2619.13
+   }
+  },
+  "28006": {
+   "nombre": "Alcobendas",
+   "slug": "alcobendas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.78,
+    "m2Anterior": 16.53
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3931.65,
+    "m2Anterior": 3912.43
+   }
+  },
+  "28007": {
+   "nombre": "Alcorcón",
+   "slug": "alcorcon",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.61,
+    "m2Anterior": 14.2
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3368.59,
+    "m2Anterior": 3099.67
+   }
+  },
+  "28013": {
+   "nombre": "Aranjuez",
+   "slug": "aranjuez",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.72,
+    "m2Anterior": 11.67
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2462.72,
+    "m2Anterior": 1895.85
+   }
+  },
+  "28014": {
+   "nombre": "Arganda del Rey",
+   "slug": "arganda-del-rey",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.3,
+    "m2Anterior": 11.56
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2593.19,
+    "m2Anterior": 2278.47
+   }
+  },
+  "28022": {
+   "nombre": "Boadilla del Monte",
+   "slug": "boadilla-del-monte",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.47,
+    "m2Anterior": 12.23
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4030.52,
+    "m2Anterior": 3522.47
+   }
+  },
+  "28045": {
+   "nombre": "Colmenar Viejo",
+   "slug": "colmenar-viejo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.54,
+    "m2Anterior": 10.83
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3155,
+    "m2Anterior": 2864.51
+   }
+  },
+  "28047": {
+   "nombre": "Collado Villalba",
+   "slug": "collado-villalba",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.49,
+    "m2Anterior": 13.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2668.11,
+    "m2Anterior": 2662.31
+   }
+  },
+  "28049": {
+   "nombre": "Coslada",
+   "slug": "coslada",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.39,
+    "m2Anterior": 12.14
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3234.41,
+    "m2Anterior": 2795.68
+   }
+  },
+  "28058": {
+   "nombre": "Fuenlabrada",
+   "slug": "fuenlabrada",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.68,
+    "m2Anterior": 15.5
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2817.84,
+    "m2Anterior": 2557.53
+   }
+  },
+  "28061": {
+   "nombre": "Galapagar",
+   "slug": "galapagar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.04,
+    "m2Anterior": 14.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2759.79,
+    "m2Anterior": 2446.49
+   }
+  },
+  "28065": {
+   "nombre": "Getafe",
+   "slug": "getafe",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.1,
+    "m2Anterior": 16.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3258.25,
+    "m2Anterior": 2976.27
+   }
+  },
+  "28074": {
+   "nombre": "Leganés",
+   "slug": "leganes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.6,
+    "m2Anterior": 14.83
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3244.6,
+    "m2Anterior": 2906.86
+   }
+  },
+  "28079": {
+   "nombre": "Madrid Capital",
+   "slug": "madrid-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 23.19,
+    "m2Anterior": 22.87
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 5854.5,
+    "m2Anterior": 5850.79
+   }
+  },
+  "28080": {
+   "nombre": "Majadahonda",
+   "slug": "majadahonda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.79,
+    "m2Anterior": 14.92
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4829.27,
+    "m2Anterior": 3974.45
+   }
+  },
+  "28092": {
+   "nombre": "Móstoles",
+   "slug": "mostoles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.89,
+    "m2Anterior": 14.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2987.96,
+    "m2Anterior": 2706.54
+   }
+  },
+  "28096": {
+   "nombre": "Navalcarnero",
+   "slug": "navalcarnero",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.35,
+    "m2Anterior": 12.98
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2382.44,
+    "m2Anterior": 2341.41
+   }
+  },
+  "28106": {
+   "nombre": "Parla",
+   "slug": "parla",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.85,
+    "m2Anterior": 14.42
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2341.41,
+    "m2Anterior": 2083.09
+   }
+  },
+  "28113": {
+   "nombre": "Pinto",
+   "slug": "pinto",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.25,
+    "m2Anterior": 13.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2936.37,
+    "m2Anterior": 2776.65
+   }
+  },
+  "28115": {
+   "nombre": "Pozuelo de Alarcón",
+   "slug": "pozuelo-de-alarcon",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.49,
+    "m2Anterior": 16.97
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4970.16,
+    "m2Anterior": 4487.23
+   }
+  },
+  "28123": {
+   "nombre": "Rivas-Vaciamadrid",
+   "slug": "rivasvaciamadrid",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.31,
+    "m2Anterior": 11.98
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3284.68,
+    "m2Anterior": 3111.65
+   }
+  },
+  "28127": {
+   "nombre": "Las Rozas de Madrid",
+   "slug": "las-rozas-de-madrid",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.29,
+    "m2Anterior": 16.36
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3813.83,
+    "m2Anterior": 3449.21
+   }
+  },
+  "28130": {
+   "nombre": "San Fernando de Henares",
+   "slug": "san-fernando-de-henares",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.09,
+    "m2Anterior": 14.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2671.08,
+    "m2Anterior": 2687.93
+   }
+  },
+  "28134": {
+   "nombre": "San Sebastián de los Reyes",
+   "slug": "san-sebastian-de-los-reyes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.45,
+    "m2Anterior": 18.83
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3817.18,
+    "m2Anterior": 3728.68
+   }
+  },
+  "28148": {
+   "nombre": "Torrejón de Ardoz",
+   "slug": "torrejon-de-ardoz",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.79,
+    "m2Anterior": 15.23
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3139.41,
+    "m2Anterior": 2736.99
+   }
+  },
+  "28161": {
+   "nombre": "Valdemoro",
+   "slug": "valdemoro",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.76,
+    "m2Anterior": 13.25
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2514.44,
+    "m2Anterior": 2447.78
+   }
+  },
+  "28181": {
+   "nombre": "Villaviciosa de Odón",
+   "slug": "villaviciosa-de-odon",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.56,
+    "m2Anterior": 17.49
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3412.12,
+    "m2Anterior": 2909.28
+   }
+  },
+  "28903": {
+   "nombre": "Tres Cantos",
+   "slug": "tres-cantos",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.93,
+    "m2Anterior": 13.67
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4060.2,
+    "m2Anterior": 3714.04
+   }
+  },
+  "29007": {
+   "nombre": "Alhaurín de la Torre",
+   "slug": "alhaurin-de-la-torre",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.58,
+    "m2Anterior": 12.77
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2805.72,
+    "m2Anterior": 2497.98
+   }
+  },
+  "29015": {
+   "nombre": "Antequera",
+   "slug": "antequera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.88,
+    "m2Anterior": 8.65
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1630.68,
+    "m2Anterior": 1367.33
+   }
+  },
+  "29025": {
+   "nombre": "Benalmádena",
+   "slug": "benalmadena",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.69,
+    "m2Anterior": 17.27
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4407.15,
+    "m2Anterior": 4131.48
+   }
+  },
+  "29051": {
+   "nombre": "Estepona",
+   "slug": "estepona",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.52,
+    "m2Anterior": 18.91
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4509.69,
+    "m2Anterior": 4275.44
+   }
+  },
+  "29054": {
+   "nombre": "Fuengirola",
+   "slug": "fuengirola",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.83,
+    "m2Anterior": 16.09
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4795,
+    "m2Anterior": 4565.05
+   }
+  },
+  "29067": {
+   "nombre": "Málaga Capital",
+   "slug": "malaga-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.26,
+    "m2Anterior": 15.82
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3835.33,
+    "m2Anterior": 3760.5
+   }
+  },
+  "29069": {
+   "nombre": "Marbella",
+   "slug": "marbella",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 19.62,
+    "m2Anterior": 18.77
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 5076.11,
+    "m2Anterior": 4855.32
+   }
+  },
+  "29070": {
+   "nombre": "Mijas",
+   "slug": "mijas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.99,
+    "m2Anterior": 15.43
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4130.97,
+    "m2Anterior": 3881.81
+   }
+  },
+  "29082": {
+   "nombre": "Rincón de la Victoria",
+   "slug": "rincon-de-la-victoria",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.71,
+    "m2Anterior": 12.47
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3622,
+    "m2Anterior": 3279.77
+   }
+  },
+  "29084": {
+   "nombre": "Ronda",
+   "slug": "ronda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.96,
+    "m2Anterior": 7.38
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1787.71,
+    "m2Anterior": 1620.22
+   }
+  },
+  "29094": {
+   "nombre": "Vélez-Málaga",
+   "slug": "velezmalaga",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.17,
+    "m2Anterior": 12.15
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3100.69,
+    "m2Anterior": 2964.12
+   }
+  },
+  "29901": {
+   "nombre": "Torremolinos",
+   "slug": "torremolinos",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.72,
+    "m2Anterior": 18.27
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4113.1,
+    "m2Anterior": 3898.01
+   }
+  },
+  "30003": {
+   "nombre": "Águilas",
+   "slug": "aguilas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.02,
+    "m2Anterior": 7.62
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2022.26,
+    "m2Anterior": 1814.98
+   }
+  },
+  "30005": {
+   "nombre": "Alcantarilla",
+   "slug": "alcantarilla",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.57,
+    "m2Anterior": 7.45
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1108.05,
+    "m2Anterior": 919.87
+   }
+  },
+  "30015": {
+   "nombre": "Caravaca de la Cruz",
+   "slug": "caravaca-de-la-cruz",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.67,
+    "m2Anterior": 9.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 696.09,
+    "m2Anterior": 610.19
+   }
+  },
+  "30016": {
+   "nombre": "Cartagena",
+   "slug": "cartagena",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.9,
+    "m2Anterior": 8.39
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2046.84,
+    "m2Anterior": 1765.37
+   }
+  },
+  "30019": {
+   "nombre": "Cieza",
+   "slug": "cieza",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.67,
+    "m2Anterior": 9.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1018.35,
+    "m2Anterior": 904.72
+   }
+  },
+  "30022": {
+   "nombre": "Jumilla",
+   "slug": "jumilla",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.67,
+    "m2Anterior": 9.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1058.1,
+    "m2Anterior": 783.14
+   }
+  },
+  "30024": {
+   "nombre": "Lorca",
+   "slug": "lorca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.46,
+    "m2Anterior": 7.16
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1397.41,
+    "m2Anterior": 1269.68
+   }
+  },
+  "30026": {
+   "nombre": "Mazarrón",
+   "slug": "mazarron",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.75,
+    "m2Anterior": 9.47
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2032.55,
+    "m2Anterior": 1684.56
+   }
+  },
+  "30027": {
+   "nombre": "Molina de Segura",
+   "slug": "molina-de-segura",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.31,
+    "m2Anterior": 7.37
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1436.65,
+    "m2Anterior": 1227.65
+   }
+  },
+  "30030": {
+   "nombre": "Murcia Capital",
+   "slug": "murcia-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.16,
+    "m2Anterior": 10.09
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1733.33,
+    "m2Anterior": 1536.9
+   }
+  },
+  "30035": {
+   "nombre": "San Javier",
+   "slug": "san-javier",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.68,
+    "m2Anterior": 10.64
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3093.3,
+    "m2Anterior": 2877.63
+   }
+  },
+  "30037": {
+   "nombre": "Torre-Pacheco",
+   "slug": "torrepacheco",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.24,
+    "m2Anterior": 9.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3336.76,
+    "m2Anterior": 3203.67
+   }
+  },
+  "30039": {
+   "nombre": "Totana",
+   "slug": "totana",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.67,
+    "m2Anterior": 9.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1172.37,
+    "m2Anterior": 1075.88
+   }
+  },
+  "30043": {
+   "nombre": "Yecla",
+   "slug": "yecla",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.67,
+    "m2Anterior": 9.19
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 981.63,
+    "m2Anterior": 882.43
+   }
+  },
+  "31232": {
+   "nombre": "Tudela",
+   "slug": "tudela",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.69,
+    "m2Anterior": 10.48
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1532.71,
+    "m2Anterior": 1590.39
+   }
+  },
+  "32054": {
+   "nombre": "Ourense Capital",
+   "slug": "ourense-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.38,
+    "m2Anterior": 8.29
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1861.11,
+    "m2Anterior": 1628.49
+   }
+  },
+  "33004": {
+   "nombre": "Avilés",
+   "slug": "aviles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.95,
+    "m2Anterior": 9.29
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1922.93,
+    "m2Anterior": 1721.67
+   }
+  },
+  "33024": {
+   "nombre": "Gijón",
+   "slug": "gijon",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.6,
+    "m2Anterior": 12.48
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2831.89,
+    "m2Anterior": 2615.97
+   }
+  },
+  "33031": {
+   "nombre": "Langreo",
+   "slug": "langreo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.73,
+    "m2Anterior": 6.87
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1046.25,
+    "m2Anterior": 911.1
+   }
+  },
+  "33044": {
+   "nombre": "Oviedo",
+   "slug": "oviedo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.23,
+    "m2Anterior": 10.86
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2386.88,
+    "m2Anterior": 2251.04
+   }
+  },
+  "33066": {
+   "nombre": "Siero",
+   "slug": "siero",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.99,
+    "m2Anterior": 9.55
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1372.14,
+    "m2Anterior": 1268.69
+   }
+  },
+  "34120": {
+   "nombre": "Palencia Capital",
+   "slug": "palencia-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.68,
+    "m2Anterior": 7.92
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1985.02,
+    "m2Anterior": 1770.61
+   }
+  },
+  "35002": {
+   "nombre": "Agüimes",
+   "slug": "aguimes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.06,
+    "m2Anterior": 12.73
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2167.99,
+    "m2Anterior": 1466.94
+   }
+  },
+  "35004": {
+   "nombre": "Arrecife",
+   "slug": "arrecife",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.48,
+    "m2Anterior": 17.43
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2382.9,
+    "m2Anterior": 1644.57
+   }
+  },
+  "35006": {
+   "nombre": "Arucas",
+   "slug": "arucas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.79,
+    "m2Anterior": 10.49
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1462.75,
+    "m2Anterior": 1506.34
+   }
+  },
+  "35011": {
+   "nombre": "Ingenio",
+   "slug": "ingenio",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.9,
+    "m2Anterior": 11.26
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1344.59,
+    "m2Anterior": 1282.62
+   }
+  },
+  "35014": {
+   "nombre": "La Oliva",
+   "slug": "la-oliva",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.92,
+    "m2Anterior": 17.11
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3777.88,
+    "m2Anterior": 3534.62
+   }
+  },
+  "35016": {
+   "nombre": "Las Palmas de Gran Canaria",
+   "slug": "las-palmas-de-gran-canaria",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.97,
+    "m2Anterior": 15.48
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2506.46,
+    "m2Anterior": 2435.84
+   }
+  },
+  "35017": {
+   "nombre": "Puerto del Rosario",
+   "slug": "puerto-del-rosario",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.05,
+    "m2Anterior": 11.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2064.51,
+    "m2Anterior": 1847.89
+   }
+  },
+  "35019": {
+   "nombre": "San Bartolomé de Tirajana",
+   "slug": "san-bartolome-de-tirajana",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 23.37,
+    "m2Anterior": 22.34
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4706.06,
+    "m2Anterior": 4526.51
+   }
+  },
+  "35022": {
+   "nombre": "Santa Lucía de Tirajana",
+   "slug": "santa-lucia-de-tirajana",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.17,
+    "m2Anterior": 11.58
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1803.89,
+    "m2Anterior": 1687.89
+   }
+  },
+  "35026": {
+   "nombre": "Telde",
+   "slug": "telde",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.71,
+    "m2Anterior": 12.63
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1789.48,
+    "m2Anterior": 1557.6
+   }
+  },
+  "36008": {
+   "nombre": "Cangas",
+   "slug": "cangas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.63,
+    "m2Anterior": 8.45
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2015.04,
+    "m2Anterior": 2103.28
+   }
+  },
+  "36026": {
+   "nombre": "Marín",
+   "slug": "marin",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.93,
+    "m2Anterior": 7.74
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1729.71,
+    "m2Anterior": 1521.13
+   }
+  },
+  "36038": {
+   "nombre": "Pontevedra Capital",
+   "slug": "pontevedra-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.23,
+    "m2Anterior": 9.17
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2439.57,
+    "m2Anterior": 2158.47
+   }
+  },
+  "36045": {
+   "nombre": "Redondela",
+   "slug": "redondela",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.08,
+    "m2Anterior": 7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1387.07,
+    "m2Anterior": 1306.05
+   }
+  },
+  "36057": {
+   "nombre": "Vigo",
+   "slug": "vigo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.08,
+    "m2Anterior": 10.16
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2581.11,
+    "m2Anterior": 2468.95
+   }
+  },
+  "36060": {
+   "nombre": "Vilagarcía de Arousa",
+   "slug": "vilagarcia-de-arousa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.46,
+    "m2Anterior": 7.46
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1680.12,
+    "m2Anterior": 1172.05
+   }
+  },
+  "37274": {
+   "nombre": "Salamanca Capital",
+   "slug": "salamanca-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.46,
+    "m2Anterior": 10.12
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2612.07,
+    "m2Anterior": 2333.5
+   }
+  },
+  "38001": {
+   "nombre": "Adeje",
+   "slug": "adeje",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 19.54,
+    "m2Anterior": 18.6
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4734.51,
+    "m2Anterior": 4668.75
+   }
+  },
+  "38006": {
+   "nombre": "Arona",
+   "slug": "arona",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.04,
+    "m2Anterior": 18.42
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3900.92,
+    "m2Anterior": 3861.98
+   }
+  },
+  "38011": {
+   "nombre": "Candelaria",
+   "slug": "candelaria",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.67,
+    "m2Anterior": 14.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2413.8,
+    "m2Anterior": 2285.26
+   }
+  },
+  "38017": {
+   "nombre": "Granadilla de Abona",
+   "slug": "granadilla-de-abona",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.46,
+    "m2Anterior": 16.91
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2886.16,
+    "m2Anterior": 3008.13
+   }
+  },
+  "38023": {
+   "nombre": "San Cristóbal de la Laguna",
+   "slug": "san-cristobal-de-la-laguna",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.55,
+    "m2Anterior": 11.21
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2365.99,
+    "m2Anterior": 2118.69
+   }
+  },
+  "38026": {
+   "nombre": "La Orotava",
+   "slug": "la-orotava",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.18,
+    "m2Anterior": 11.9
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2404.07,
+    "m2Anterior": 1830.14
+   }
+  },
+  "38028": {
+   "nombre": "Puerto de la Cruz",
+   "slug": "puerto-de-la-cruz",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.59,
+    "m2Anterior": 17.42
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3605.54,
+    "m2Anterior": 3280.95
+   }
+  },
+  "38031": {
+   "nombre": "Los Realejos",
+   "slug": "los-realejos",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.37,
+    "m2Anterior": 12.94
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2233.63,
+    "m2Anterior": 2167.67
+   }
+  },
+  "38038": {
+   "nombre": "Santa Cruz de Tenerife Capital",
+   "slug": "santa-cruz-de-tenerife-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.38,
+    "m2Anterior": 13.45
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2537.88,
+    "m2Anterior": 2572.13
+   }
+  },
+  "39016": {
+   "nombre": "Camargo",
+   "slug": "camargo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.66,
+    "m2Anterior": 10.4
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2476.19,
+    "m2Anterior": 2476.19
+   }
+  },
+  "39020": {
+   "nombre": "Castro-Urdiales",
+   "slug": "castrourdiales",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.72,
+    "m2Anterior": 11.12
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2733.83,
+    "m2Anterior": 2341.73
+   }
+  },
+  "39075": {
+   "nombre": "Santander",
+   "slug": "santander",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.11,
+    "m2Anterior": 12.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2794.87,
+    "m2Anterior": 2619.95
+   }
+  },
+  "39087": {
+   "nombre": "Torrelavega",
+   "slug": "torrelavega",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.36,
+    "m2Anterior": 8.67
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1628.79,
+    "m2Anterior": 1457.53
+   }
+  },
+  "40194": {
+   "nombre": "Segovia Capital",
+   "slug": "segovia-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.11,
+    "m2Anterior": 11.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2133.16,
+    "m2Anterior": 2038.72
+   }
+  },
+  "41004": {
+   "nombre": "Alcalá de Guadaira",
+   "slug": "alcala-de-guadaira",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.2,
+    "m2Anterior": 9.14
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1509.75,
+    "m2Anterior": 1422.62
+   }
+  },
+  "41021": {
+   "nombre": "Camas",
+   "slug": "camas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.56,
+    "m2Anterior": 11.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1785.98,
+    "m2Anterior": 1518.7
+   }
+  },
+  "41024": {
+   "nombre": "Carmona",
+   "slug": "carmona",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.83,
+    "m2Anterior": 8.05
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1005.07,
+    "m2Anterior": 1080.31
+   }
+  },
+  "41034": {
+   "nombre": "Coria del Río",
+   "slug": "coria-del-rio",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.53,
+    "m2Anterior": 16.59
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1324.56,
+    "m2Anterior": 1216.41
+   }
+  },
+  "41038": {
+   "nombre": "Dos Hermanas",
+   "slug": "dos-hermanas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.24,
+    "m2Anterior": 10.12
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1675.32,
+    "m2Anterior": 1502.87
+   }
+  },
+  "41039": {
+   "nombre": "Écija",
+   "slug": "ecija",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.33,
+    "m2Anterior": 7.14
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1161.45,
+    "m2Anterior": 1124.96
+   }
+  },
+  "41053": {
+   "nombre": "Lebrija",
+   "slug": "lebrija",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.84,
+    "m2Anterior": 5.87
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 860.47,
+    "m2Anterior": 860.05
+   }
+  },
+  "41059": {
+   "nombre": "Mairena del Aljarafe",
+   "slug": "mairena-del-aljarafe",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.94,
+    "m2Anterior": 9.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1854.52,
+    "m2Anterior": 1948.99
+   }
+  },
+  "41065": {
+   "nombre": "Morón de la Frontera",
+   "slug": "moron-de-la-frontera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.63,
+    "m2Anterior": 5.46
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 903.93,
+    "m2Anterior": 828.99
+   }
+  },
+  "41069": {
+   "nombre": "Los Palacios y Villafranca",
+   "slug": "los-palacios-y-villafranca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.38,
+    "m2Anterior": 12.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1232.56,
+    "m2Anterior": 988.11
+   }
+  },
+  "41081": {
+   "nombre": "La Rinconada",
+   "slug": "la-rinconada",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.11,
+    "m2Anterior": 7.86
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1621.91,
+    "m2Anterior": 1376.51
+   }
+  },
+  "41091": {
+   "nombre": "Sevilla Capital",
+   "slug": "sevilla-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.37,
+    "m2Anterior": 13.74
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2373.54,
+    "m2Anterior": 2484.93
+   }
+  },
+  "41095": {
+   "nombre": "Utrera",
+   "slug": "utrera",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.33,
+    "m2Anterior": 7.89
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1240,
+    "m2Anterior": 1198.15
+   }
+  },
+  "42173": {
+   "nombre": "Soria Capital",
+   "slug": "soria-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.72,
+    "m2Anterior": 9.54
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1901.52,
+    "m2Anterior": 2342.53
+   }
+  },
+  "43038": {
+   "nombre": "Cambrils",
+   "slug": "cambrils",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.61,
+    "m2Anterior": 10.54
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2736.2,
+    "m2Anterior": 2564.26
+   }
+  },
+  "43123": {
+   "nombre": "Reus",
+   "slug": "reus",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.33,
+    "m2Anterior": 8.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1625.58,
+    "m2Anterior": 1469.76
+   }
+  },
+  "43148": {
+   "nombre": "Tarragona Capital",
+   "slug": "tarragona-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.03,
+    "m2Anterior": 10.8
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1834.04,
+    "m2Anterior": 1653.95
+   }
+  },
+  "43155": {
+   "nombre": "Tortosa",
+   "slug": "tortosa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.07,
+    "m2Anterior": 6.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1197.8,
+    "m2Anterior": 1259.15
+   }
+  },
+  "43163": {
+   "nombre": "El Vendrell",
+   "slug": "el-vendrell",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.68,
+    "m2Anterior": 9.65
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1890.64,
+    "m2Anterior": 1737.64
+   }
+  },
+  "43905": {
+   "nombre": "Salou",
+   "slug": "salou",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.75,
+    "m2Anterior": 11.38
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2816.67,
+    "m2Anterior": 2632.51
+   }
+  },
+  "44216": {
+   "nombre": "Teruel Capital",
+   "slug": "teruel-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.91,
+    "m2Anterior": 8.55
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2088.34,
+    "m2Anterior": 1651.94
+   }
+  },
+  "45081": {
+   "nombre": "Illescas",
+   "slug": "illescas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.56,
+    "m2Anterior": 7.62
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1886.41,
+    "m2Anterior": 1590.78
+   }
+  },
+  "45165": {
+   "nombre": "Talavera de la Reina",
+   "slug": "talavera-de-la-reina",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.88,
+    "m2Anterior": 7.64
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1187.44,
+    "m2Anterior": 1063.79
+   }
+  },
+  "45168": {
+   "nombre": "Toledo Capital",
+   "slug": "toledo-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.1,
+    "m2Anterior": 10.61
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1991.09,
+    "m2Anterior": 1731.86
+   }
+  },
+  "46005": {
+   "nombre": "Alaquàs",
+   "slug": "alaquas",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.58,
+    "m2Anterior": 12.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1846.4,
+    "m2Anterior": 1476.11
+   }
+  },
+  "46017": {
+   "nombre": "Alzira",
+   "slug": "alzira",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.32,
+    "m2Anterior": 7.65
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1312.91,
+    "m2Anterior": 1162.51
+   }
+  },
+  "46021": {
+   "nombre": "Aldaia",
+   "slug": "aldaia",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.44,
+    "m2Anterior": 14.67
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1755.34,
+    "m2Anterior": 1605.08
+   }
+  },
+  "46029": {
+   "nombre": "Algemesí",
+   "slug": "algemesi",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.16,
+    "m2Anterior": 8.07
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1035.24,
+    "m2Anterior": 885.77
+   }
+  },
+  "46078": {
+   "nombre": "Burjassot",
+   "slug": "burjassot",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.69,
+    "m2Anterior": 11.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2298,
+    "m2Anterior": 1996.37
+   }
+  },
+  "46094": {
+   "nombre": "Catarroja",
+   "slug": "catarroja",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12,
+    "m2Anterior": 12.33
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1554.9,
+    "m2Anterior": 1414.53
+   }
+  },
+  "46102": {
+   "nombre": "Quart de Poblet",
+   "slug": "quart-de-poblet",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.75,
+    "m2Anterior": 17.01
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2294.22,
+    "m2Anterior": 1565.48
+   }
+  },
+  "46110": {
+   "nombre": "Xirivella",
+   "slug": "xirivella",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.01,
+    "m2Anterior": 13.62
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2109.16,
+    "m2Anterior": 1951.93
+   }
+  },
+  "46131": {
+   "nombre": "Gandia",
+   "slug": "gandia",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.33,
+    "m2Anterior": 8.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1828.79,
+    "m2Anterior": 1633.46
+   }
+  },
+  "46145": {
+   "nombre": "Xàtiva",
+   "slug": "xativa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.17,
+    "m2Anterior": 7.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1225.07,
+    "m2Anterior": 1028.96
+   }
+  },
+  "46159": {
+   "nombre": "Manises",
+   "slug": "manises",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.69,
+    "m2Anterior": 11.55
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2092.97,
+    "m2Anterior": 1623.63
+   }
+  },
+  "46169": {
+   "nombre": "Mislata",
+   "slug": "mislata",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.47,
+    "m2Anterior": 13.43
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2513.13,
+    "m2Anterior": 2496.72
+   }
+  },
+  "46181": {
+   "nombre": "Oliva",
+   "slug": "oliva",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.18,
+    "m2Anterior": 7.89
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1547.21,
+    "m2Anterior": 1499.62
+   }
+  },
+  "46184": {
+   "nombre": "Ontinyent",
+   "slug": "ontinyent",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.34,
+    "m2Anterior": 7.18
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1172.6,
+    "m2Anterior": 1048.62
+   }
+  },
+  "46190": {
+   "nombre": "Paterna",
+   "slug": "paterna",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.07,
+    "m2Anterior": 11.83
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2254.34,
+    "m2Anterior": 2313.32
+   }
+  },
+  "46235": {
+   "nombre": "Sueca",
+   "slug": "sueca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.63,
+    "m2Anterior": 11.5
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1604.51,
+    "m2Anterior": 1375.92
+   }
+  },
+  "46244": {
+   "nombre": "Torrent",
+   "slug": "torrent",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.83,
+    "m2Anterior": 10.77
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1956.49,
+    "m2Anterior": 1694.29
+   }
+  },
+  "46250": {
+   "nombre": "Valencia Capital",
+   "slug": "valencia-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.81,
+    "m2Anterior": 15.8
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3344.67,
+    "m2Anterior": 3201.96
+   }
+  },
+  "47186": {
+   "nombre": "Valladolid Capital",
+   "slug": "valladolid-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.44,
+    "m2Anterior": 9.88
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2069.56,
+    "m2Anterior": 1904.1
+   }
+  },
+  "48013": {
+   "nombre": "Barakaldo",
+   "slug": "barakaldo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.64,
+    "m2Anterior": 14.05
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3170.73,
+    "m2Anterior": 3104.81
+   }
+  },
+  "48015": {
+   "nombre": "Basauri",
+   "slug": "basauri",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.45,
+    "m2Anterior": 16.78
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3118.31,
+    "m2Anterior": 3117.15
+   }
+  },
+  "48020": {
+   "nombre": "Bilbao",
+   "slug": "bilbao",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.26,
+    "m2Anterior": 16.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3996.09,
+    "m2Anterior": 3723.63
+   }
+  },
+  "48027": {
+   "nombre": "Durango",
+   "slug": "durango",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.78,
+    "m2Anterior": 16.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3273.81,
+    "m2Anterior": 2716.75
+   }
+  },
+  "48036": {
+   "nombre": "Galdakao",
+   "slug": "galdakao",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.78,
+    "m2Anterior": 16.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2942.1,
+    "m2Anterior": 2743.1
+   }
+  },
+  "48044": {
+   "nombre": "Getxo",
+   "slug": "getxo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.72,
+    "m2Anterior": 15.6
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4632.47,
+    "m2Anterior": 4281.75
+   }
+  },
+  "48054": {
+   "nombre": "Leioa",
+   "slug": "leioa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.67,
+    "m2Anterior": 13.5
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3592.3,
+    "m2Anterior": 3659.51
+   }
+  },
+  "48078": {
+   "nombre": "Portugalete",
+   "slug": "portugalete",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.21,
+    "m2Anterior": 13.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3234.13,
+    "m2Anterior": 3091.69
+   }
+  },
+  "48082": {
+   "nombre": "Santurtzi",
+   "slug": "santurtzi",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.67,
+    "m2Anterior": 16.85
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3383.94,
+    "m2Anterior": 2892.39
+   }
+  },
+  "48084": {
+   "nombre": "Sestao",
+   "slug": "sestao",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.78,
+    "m2Anterior": 16.04
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2863.84,
+    "m2Anterior": 1978.04
+   }
+  },
+  "49275": {
+   "nombre": "Zamora Capital",
+   "slug": "zamora-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.77,
+    "m2Anterior": 7.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1416.08,
+    "m2Anterior": 1268.52
+   }
+  },
+  "50297": {
+   "nombre": "Zaragoza Capital",
+   "slug": "zaragoza-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.27,
+    "m2Anterior": 12.18
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2265.05,
+    "m2Anterior": 2119.05
+   }
+  },
+  "51001": {
+   "nombre": "Ceuta Capital",
+   "slug": "ceuta-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.97,
+    "m2Anterior": 14.23
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1707.75,
+    "m2Anterior": 2354.4
+   }
+  },
+  "52001": {
+   "nombre": "Melilla Capital",
+   "slug": "melilla-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.09,
+    "m2Anterior": 11.33
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2360.59,
+    "m2Anterior": 2188.45
+   }
+  },
+  "01059": {
+   "nombre": "Vitoria - Gasteiz",
+   "slug": "vitoria-gasteiz",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.71,
+    "m2Anterior": 12.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3090.71,
+    "m2Anterior": 2871.82
+   }
+  },
+  "02003": {
+   "nombre": "Albacete Capital",
+   "slug": "albacete-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.83,
+    "m2Anterior": 8.2
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1855.77,
+    "m2Anterior": 1738.51
+   }
+  },
+  "02009": {
+   "nombre": "Almansa",
+   "slug": "almansa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.4,
+    "m2Anterior": 5.39
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 833.33,
+    "m2Anterior": 842.43
+   }
+  },
+  "02037": {
+   "nombre": "Hellín",
+   "slug": "hellin",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.7,
+    "m2Anterior": 7.96
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 919.8,
+    "m2Anterior": 857.4
+   }
+  },
+  "02081": {
+   "nombre": "Villarrobledo",
+   "slug": "villarrobledo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 4.37,
+    "m2Anterior": 4.39
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 614.13,
+    "m2Anterior": 613.66
+   }
+  },
+  "03031": {
+   "nombre": "Benidorm",
+   "slug": "benidorm",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.93,
+    "m2Anterior": 16.42
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4050.82,
+    "m2Anterior": 3536.36
+   }
+  },
+  "03059": {
+   "nombre": "Crevillent",
+   "slug": "crevillent",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 5.53,
+    "m2Anterior": 8.76
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1215.19,
+    "m2Anterior": 1090.3
+   }
+  },
+  "03063": {
+   "nombre": "Dénia",
+   "slug": "denia",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.72,
+    "m2Anterior": 11.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3720.66,
+    "m2Anterior": 3498.86
+   }
+  },
+  "03050": {
+   "nombre": "El Campello",
+   "slug": "el-campello",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.09,
+    "m2Anterior": 12.67
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3340.58,
+    "m2Anterior": 3300
+   }
+  },
+  "03066": {
+   "nombre": "Elda",
+   "slug": "elda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.47,
+    "m2Anterior": 8.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1050.91,
+    "m2Anterior": 919.8
+   }
+  },
+  "03093": {
+   "nombre": "Novelda",
+   "slug": "novelda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.15,
+    "m2Anterior": 6.84
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1053.68,
+    "m2Anterior": 958.23
+   }
+  },
+  "03099": {
+   "nombre": "Orihuela",
+   "slug": "orihuela",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.04,
+    "m2Anterior": 11.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3154.92,
+    "m2Anterior": 3026.11
+   }
+  },
+  "03104": {
+   "nombre": "Petrer",
+   "slug": "petrer",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.46,
+    "m2Anterior": 7.09
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1383.93,
+    "m2Anterior": 1148.69
+   }
+  },
+  "03121": {
+   "nombre": "Santa Pola",
+   "slug": "santa-pola",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.47,
+    "m2Anterior": 11.53
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3189.48,
+    "m2Anterior": 2899.03
+   }
+  },
+  "03133": {
+   "nombre": "Torrevieja",
+   "slug": "torrevieja",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.88,
+    "m2Anterior": 12.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2896.57,
+    "m2Anterior": 2648.17
+   }
+  },
+  "03140": {
+   "nombre": "Villena",
+   "slug": "villena",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.17,
+    "m2Anterior": 5.53
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 771.62,
+    "m2Anterior": 772.94
+   }
+  },
+  "04013": {
+   "nombre": "Almería Capital",
+   "slug": "almeria-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.98,
+    "m2Anterior": 8.92
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1441.07,
+    "m2Anterior": 1509.24
+   }
+  },
+  "04902": {
+   "nombre": "El Ejido",
+   "slug": "el-ejido",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.13,
+    "m2Anterior": 8.33
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1144.45,
+    "m2Anterior": 1089.18
+   }
+  },
+  "04066": {
+   "nombre": "Níjar",
+   "slug": "nijar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.56,
+    "m2Anterior": 13.2
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1130.18,
+    "m2Anterior": 1040.64
+   }
+  },
+  "04079": {
+   "nombre": "Roquetas de Mar",
+   "slug": "roquetas-de-mar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.13,
+    "m2Anterior": 8.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1521.98,
+    "m2Anterior": 1473.25
+   }
+  },
+  "05019": {
+   "nombre": "Ávila Capital",
+   "slug": "avila-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.67,
+    "m2Anterior": 8.25
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1636.42,
+    "m2Anterior": 1361.76
+   }
+  },
+  "06011": {
+   "nombre": "Almendralejo",
+   "slug": "almendralejo",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 5.9,
+    "m2Anterior": 5.38
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 865.67,
+    "m2Anterior": 805.53
+   }
+  },
+  "06015": {
+   "nombre": "Badajoz Capital",
+   "slug": "badajoz-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 8.2,
+    "m2Anterior": 7.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1723.4,
+    "m2Anterior": 1605.3
+   }
+  },
+  "06044": {
+   "nombre": "Don Benito",
+   "slug": "don-benito",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 6.39,
+    "m2Anterior": 6.08
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 888.35,
+    "m2Anterior": 791.95
+   }
+  },
+  "06083": {
+   "nombre": "Mérida",
+   "slug": "merida",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 7.17,
+    "m2Anterior": 7.15
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1270.84,
+    "m2Anterior": 1109.68
+   }
+  },
+  "06153": {
+   "nombre": "Villanueva de la Serena",
+   "slug": "villanueva-de-la-serena",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 5.89,
+    "m2Anterior": 5.71
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 764.44,
+    "m2Anterior": 704.68
+   }
+  },
+  "07011": {
+   "nombre": "Calvià",
+   "slug": "calvia",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 21.99,
+    "m2Anterior": 21.3
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 6703.91,
+    "m2Anterior": 6055.32
+   }
+  },
+  "07015": {
+   "nombre": "Ciutadella de Menorca",
+   "slug": "ciutadella-de-menorca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.71,
+    "m2Anterior": 13.47
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4039.59,
+    "m2Anterior": 3911.62
+   }
+  },
+  "07026": {
+   "nombre": "Eivissa",
+   "slug": "eivissa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 22.26,
+    "m2Anterior": 21.13
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 7048.44,
+    "m2Anterior": 6814.89
+   }
+  },
+  "07027": {
+   "nombre": "Inca",
+   "slug": "inca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16,
+    "m2Anterior": 12.59
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2767.74,
+    "m2Anterior": 2770.86
+   }
+  },
+  "07031": {
+   "nombre": "Llucmajor",
+   "slug": "llucmajor",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.86,
+    "m2Anterior": 16.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4085.23,
+    "m2Anterior": 3882.33
+   }
+  },
+  "07033": {
+   "nombre": "Manacor",
+   "slug": "manacor",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.74,
+    "m2Anterior": 13.91
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3491.96,
+    "m2Anterior": 3351.93
+   }
+  },
+  "07036": {
+   "nombre": "Marratxí",
+   "slug": "marratxi",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.46,
+    "m2Anterior": 15.11
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3976.66,
+    "m2Anterior": 3512.45
+   }
+  },
+  "07032": {
+   "nombre": "Maó / Mahón",
+   "slug": "mao-mahon",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.49,
+    "m2Anterior": 7.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3809.69,
+    "m2Anterior": 3413.93
+   }
+  },
+  "08015": {
+   "nombre": "Badalona",
+   "slug": "badalona",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.17,
+    "m2Anterior": 18.97
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2567.76,
+    "m2Anterior": 2516.64
+   }
+  },
+  "08252": {
+   "nombre": "Barberà del Vallès",
+   "slug": "barbera-del-valles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.26,
+    "m2Anterior": 11.24
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2387.69,
+    "m2Anterior": 2415.59
+   }
+  },
+  "08019": {
+   "nombre": "Barcelona Capital",
+   "slug": "barcelona-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 23.69,
+    "m2Anterior": 23.96
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4923.14,
+    "m2Anterior": 4899.73
+   }
+  },
+  "08056": {
+   "nombre": "Castelldefels",
+   "slug": "castelldefels",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.23,
+    "m2Anterior": 20.37
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4439.65,
+    "m2Anterior": 4363.15
+   }
+  },
+  "08266": {
+   "nombre": "Cerdanyola del Vallès",
+   "slug": "cerdanyola-del-valles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.1,
+    "m2Anterior": 12.86
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3032.38,
+    "m2Anterior": 3020.51
+   }
+  },
+  "08073": {
+   "nombre": "Cornellà de Llobregat",
+   "slug": "cornella-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.52,
+    "m2Anterior": 17.69
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2851.57,
+    "m2Anterior": 2746.73
+   }
+  },
+  "08169": {
+   "nombre": "El Prat de Llobregat",
+   "slug": "el-prat-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.37,
+    "m2Anterior": 13.31
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3122.06,
+    "m2Anterior": 2848.04
+   }
+  },
+  "08077": {
+   "nombre": "Esplugues de Llobregat",
+   "slug": "esplugues-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 24.73,
+    "m2Anterior": 26.16
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 4027.82,
+    "m2Anterior": 3757.01
+   }
+  },
+  "08089": {
+   "nombre": "Gavà",
+   "slug": "gava",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 20.22,
+    "m2Anterior": 22.68
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3381.27,
+    "m2Anterior": 3218.02
+   }
+  },
+  "08096": {
+   "nombre": "Granollers",
+   "slug": "granollers",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.31,
+    "m2Anterior": 11.71
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2746.36,
+    "m2Anterior": 2339.16
+   }
+  },
+  "08102": {
+   "nombre": "Igualada",
+   "slug": "igualada",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.6,
+    "m2Anterior": 8.76
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2157.15,
+    "m2Anterior": 1780.72
+   }
+  },
+  "08101": {
+   "nombre": "L'Hospitalet de Llobregat",
+   "slug": "l-hospitalet-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 21.24,
+    "m2Anterior": 21.62
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3079.13,
+    "m2Anterior": 2800.3
+   }
+  },
+  "08113": {
+   "nombre": "Manresa",
+   "slug": "manresa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.04,
+    "m2Anterior": 8.66
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1475.27,
+    "m2Anterior": 1367.82
+   }
+  },
+  "08114": {
+   "nombre": "Martorell",
+   "slug": "martorell",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.21,
+    "m2Anterior": 12.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2205.66,
+    "m2Anterior": 1980.32
+   }
+  },
+  "08121": {
+   "nombre": "Mataró",
+   "slug": "mataro",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.73,
+    "m2Anterior": 14.55
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2154.06,
+    "m2Anterior": 1972.49
+   }
+  },
+  "08124": {
+   "nombre": "Mollet del Vallès",
+   "slug": "mollet-del-valles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.6,
+    "m2Anterior": 12.39
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2230.13,
+    "m2Anterior": 2014.54
+   }
+  },
+  "08125": {
+   "nombre": "Montcada i Reixac",
+   "slug": "montcada-i-reixac",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.57,
+    "m2Anterior": 12.98
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1950.69,
+    "m2Anterior": 1896.6
+   }
+  },
+  "08163": {
+   "nombre": "Pineda de Mar",
+   "slug": "pineda-de-mar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 10.56,
+    "m2Anterior": 13.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2226.19,
+    "m2Anterior": 2269.7
+   }
+  },
+  "08172": {
+   "nombre": "Premià de Mar",
+   "slug": "premia-de-mar",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.99,
+    "m2Anterior": 12.74
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2833.33,
+    "m2Anterior": 2597.47
+   }
+  },
+  "08180": {
+   "nombre": "Ripollet",
+   "slug": "ripollet",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.11,
+    "m2Anterior": 12.56
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2040.3,
+    "m2Anterior": 1908.28
+   }
+  },
+  "08184": {
+   "nombre": "Rubí",
+   "slug": "rubi",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 14.05,
+    "m2Anterior": 12.86
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2246.18,
+    "m2Anterior": 2028.37
+   }
+  },
+  "08187": {
+   "nombre": "Sabadell",
+   "slug": "sabadell",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.77,
+    "m2Anterior": 12.21
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2219.42,
+    "m2Anterior": 2250.43
+   }
+  },
+  "08194": {
+   "nombre": "Sant Adrià de Besòs",
+   "slug": "sant-adria-de-besos",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.94,
+    "m2Anterior": 19.54
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3386.58,
+    "m2Anterior": 3171.81
+   }
+  },
+  "08196": {
+   "nombre": "Sant Andreu de la Barca",
+   "slug": "sant-andreu-de-la-barca",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.38,
+    "m2Anterior": 11.75
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2570.37,
+    "m2Anterior": 2365.24
+   }
+  },
+  "08200": {
+   "nombre": "Sant Boi de Llobregat",
+   "slug": "sant-boi-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.18,
+    "m2Anterior": 11.73
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2716.72,
+    "m2Anterior": 2322.05
+   }
+  },
+  "08205": {
+   "nombre": "Sant Cugat del Vallès",
+   "slug": "sant-cugat-del-valles",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 16.96,
+    "m2Anterior": 17.14
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 5071.3,
+    "m2Anterior": 4492.63
+   }
+  },
+  "08211": {
+   "nombre": "Sant Feliu de Llobregat",
+   "slug": "sant-feliu-de-llobregat",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 13.04,
+    "m2Anterior": 14.9
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3299.15,
+    "m2Anterior": 3119.33
+   }
+  },
+  "08217": {
+   "nombre": "Sant Joan Despí",
+   "slug": "sant-joan-despi",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 18.37,
+    "m2Anterior": 17.02
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3942.32,
+    "m2Anterior": 3387.7
+   }
+  },
+  "08231": {
+   "nombre": "Sant Pere de Ribes",
+   "slug": "sant-pere-de-ribes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 19.13,
+    "m2Anterior": 14.17
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 3066.67,
+    "m2Anterior": 2493.33
+   }
+  },
+  "08263": {
+   "nombre": "Sant Vicenç Dels Horts",
+   "slug": "sant-vicenc-dels-horts",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 21.06,
+    "m2Anterior": 22.25
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2141,
+    "m2Anterior": 2013.76
+   }
+  },
+  "08245": {
+   "nombre": "Santa Coloma de Gramenet",
+   "slug": "santa-coloma-de-gramenet",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 23.35,
+    "m2Anterior": 21.7
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2272.73,
+    "m2Anterior": 2450.62
+   }
+  },
+  "08260": {
+   "nombre": "Santa Perpètua de Mogoda",
+   "slug": "santa-perpetua-de-mogoda",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.63,
+    "m2Anterior": 11.89
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2369.48,
+    "m2Anterior": 2232.06
+   }
+  },
+  "08270": {
+   "nombre": "Sitges",
+   "slug": "sitges",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 21.17,
+    "m2Anterior": 20.05
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 5709.36,
+    "m2Anterior": 5131.04
+   }
+  },
+  "08279": {
+   "nombre": "Terrassa",
+   "slug": "terrassa",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.79,
+    "m2Anterior": 12.97
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2093.75,
+    "m2Anterior": 2124.17
+   }
+  },
+  "08298": {
+   "nombre": "Vic",
+   "slug": "vic",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.66,
+    "m2Anterior": 10.03
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2353.63,
+    "m2Anterior": 2109.32
+   }
+  },
+  "08301": {
+   "nombre": "Viladecans",
+   "slug": "viladecans",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 17.42,
+    "m2Anterior": 17.47
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2989.54,
+    "m2Anterior": 2714.55
+   }
+  },
+  "08305": {
+   "nombre": "Vilafranca del Penedès",
+   "slug": "vilafranca-del-penedes",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.57,
+    "m2Anterior": 9.82
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2394.55,
+    "m2Anterior": 2418.7
+   }
+  },
+  "08307": {
+   "nombre": "Vilanova i la Geltrú",
+   "slug": "vilanova-i-la-geltru",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 15.44,
+    "m2Anterior": 16.43
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2816.78,
+    "m2Anterior": 2622.29
+   }
+  },
+  "09018": {
+   "nombre": "Aranda de Duero",
+   "slug": "aranda-de-duero",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 9.27,
+    "m2Anterior": 8.72
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1550.82,
+    "m2Anterior": 1491.1
+   }
+  },
+  "09059": {
+   "nombre": "Burgos Capital",
+   "slug": "burgos-capital",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 11.11,
+    "m2Anterior": 10.61
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 2310.13,
+    "m2Anterior": 2115.81
+   }
+  },
+  "09219": {
+   "nombre": "Miranda de Ebro",
+   "slug": "miranda-de-ebro",
+   "alquiler": {
+    "mes": "2026-11",
+    "m2": 12.53,
+    "m2Anterior": 11.01
+   },
+   "compra": {
+    "mes": "2026-11",
+    "m2": 1458.8,
+    "m2Anterior": 1429.42
+   }
+  }
+ }
+}

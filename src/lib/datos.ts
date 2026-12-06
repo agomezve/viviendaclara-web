@@ -8,6 +8,7 @@ import euriborJson from '../data/euribor.json';
 import portalesJson from '../data/portales.json';
 import impuestosJson from '../data/impuestos.json';
 import habitacionesJson from '../data/habitaciones.json';
+import anunciosJson from '../data/anuncios.json';
 import type { ReglaITP } from './calculos';
 
 export interface Alquiler {
@@ -68,7 +69,9 @@ export const MUNICIPIOS = municipiosJson as Municipio[];
 export const PROVINCIAS = provinciasJson as Provincia[];
 export const COMUNIDADES = comunidadesJson as Comunidad[];
 export const FUENTES = fuentesJson;
-export const EURIBOR = euriborJson as { valor: number; mes: string; serie: { mes: string; valor: number }[]; fuente: string; url: string };
+export const EURIBOR = euriborJson as { valor: number; mes: string; serie: { mes: string; valor: number }[]; fuente: string; url: string; hipotecasNuevas?: { valor: number; mes: string; fuente: string; url: string } };
+/** Tipo medio de las hipotecas nuevas en España (BCE). Si falta, Euríbor + 1 punto como aproximación prudente. */
+export const TIPO_HIPOTECAS = EURIBOR.hipotecasNuevas ?? { valor: Math.round((EURIBOR.valor + 1) * 100) / 100, mes: EURIBOR.mes, fuente: EURIBOR.fuente, url: EURIBOR.url };
 export const IMPUESTOS = impuestosJson as unknown as {
   revisado: string;
   fuente: { nombre: string; url: string };
@@ -123,6 +126,28 @@ export function ubicacionesPortales(m: Municipio | undefined, codigoProvincia: s
 }
 
 /** Datos mínimos de cada municipio para los buscadores del navegador. */
+// ─── Precios de los anuncios de hoy (índice de Fotocasa) ───────────────────
+// Lo que piden los anuncios ahora. Los datos oficiales (SERPAVI, valor tasado) llegan con retraso
+// y, en alquiler, recogen contratos antiguos: para saber qué te encontrarás al buscar, mandan los anuncios.
+
+type PrecioAnuncio = { mes: string; m2: number; m2Anterior?: number | null };
+export const ANUNCIOS = anunciosJson as unknown as {
+  fuente: string;
+  url: string;
+  descargado: string;
+  mes: string;
+  municipios: Record<string, { nombre: string; slug: string; alquiler?: PrecioAnuncio | null; compra?: PrecioAnuncio | null }>;
+};
+
+export function anuncios(ine: string) {
+  return ANUNCIOS.municipios[ine] ?? null;
+}
+
+/** «noviembre de 2026» a partir de «2026-11». */
+export function mesAnuncios(mes = ANUNCIOS.mes) {
+  return mesLegible(mes);
+}
+
 export function indiceBuscador() {
   return MUNICIPIOS.map((m) => {
     const u = ubicacionesPortales(m, m.provincia);
@@ -138,6 +163,8 @@ export function indiceBuscador() {
       a25: m.alquiler?.mesP25 ?? null,
       a75: m.alquiler?.mesP75 ?? null,
       sup: m.alquiler?.superficie ?? null,
+      aa2: anuncios(m.ine)?.alquiler?.m2 ?? null,
+      ac2: anuncios(m.ine)?.compra?.m2 ?? null,
       r: m.rentaHogar,
       id: u.idealista,
       fc: u.fotocasa,
@@ -163,6 +190,8 @@ export function indiceProvincias() {
       a25: p.alquiler?.mesP25 ?? null,
       a75: p.alquiler?.mesP75 ?? null,
       sup: p.alquiler?.superficie ?? null,
+      aa2: null as number | null,
+      ac2: null as number | null,
       id: u.idealista,
       fc: u.fotocasa,
       h: precioHabitacion(null, p.ccaa).map((x) => [x.fuente, x.mes, 0] as [string, number, number]),

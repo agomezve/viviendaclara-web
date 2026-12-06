@@ -11,10 +11,11 @@ const raiz = document.querySelector<HTMLElement>('[data-buscador]');
 if (raiz) iniciar(raiz);
 
 function iniciar(raiz: HTMLElement) {
-  const { municipios, provincias, superficie } = leeDatos<{
+  const { municipios, provincias, superficie, mesAnuncios } = leeDatos<{
     municipios: EntradaBuscador[];
     provincias: EntradaProvincia[];
     superficie: number;
+    mesAnuncios: string;
   }>('datos-buscador');
 
   const lugares = new Map<string, Lugar>();
@@ -108,45 +109,77 @@ function iniciar(raiz: HTMLElement) {
         else if (max < ref[1]) partes.push('Tu presupuesto está algo por debajo de la media: hay opciones, pero menos.');
         else partes.push('Tu presupuesto llega a la media de los anuncios.');
       }
-      if (l.am) partes.push(`Un piso entero se alquila por una mediana de ${euros(l.am)} al mes.`);
+      if (l.aa2) partes.push(`Un piso entero de ${miles(l.sup ?? superficie)} m² sale por unos ${euros(l.aa2 * (l.sup ?? superficie))} al mes en los anuncios.`);
+      else if (l.am) partes.push(`Un piso entero se alquilaba por una mediana de ${euros(l.am)} al mes en los contratos de 2024.`);
       partes.push('Abre las habitaciones disponibles con tu presupuesto en Idealista y Fotocasa.');
       detalle.textContent = partes.join(' ');
       fuente.textContent = ref
-        ? `Habitaciones: informes de Fotocasa (julio de 2026) e idealista (2.º trimestre de 2026), con los precios que piden los anuncios.${l.am ? ' Piso entero: contratos de 2024 declarados a Hacienda (SERPAVI).' : ''}`
+        ? `Habitaciones: informes de Fotocasa (julio de 2026) e idealista (2.º trimestre de 2026), con los precios que piden los anuncios.${l.aa2 ? ` Piso entero: índice de Fotocasa (${mesAnuncios}).` : l.am ? ' Piso entero: contratos de 2024 declarados a Hacienda (SERPAVI).' : ''}`
         : 'Alquiler mediano de un piso: contratos de 2024 declarados a Hacienda (SERPAVI, Ministerio de Vivienda).';
     } else if (f.operacion === 'alquiler') {
       titulo.textContent = `Alquilar en ${nombre}${max ? ` con ${euros(max)} al mes` : ''}`;
-      if (max && l.am2) {
-        cifra.textContent = `${miles(max / l.am2)} m²`;
-        cifraTexto.textContent = 'es la superficie que pagas con tu presupuesto al precio mediano por m²';
+      const sup = l.sup ?? superficie;
+      const contratos = l.am
+        ? `En los contratos de 2024 declarados a Hacienda la mediana era de ${euros(l.am)} al mes (${decimal1(l.am2)} €/m²)${l.sup ? ` por ${miles(l.sup)} m²` : ''}.`
+        : '';
+      if (l.aa2) {
+        // Lo que piden hoy los anuncios: es lo que te vas a encontrar al buscar.
+        if (max) {
+          cifra.textContent = `${miles(max / l.aa2)} m²`;
+          cifraTexto.textContent = `es lo que te da tu presupuesto al precio que piden hoy los anuncios (${decimal1(l.aa2)} €/m² al mes)`;
+        } else {
+          cifra.textContent = euros(l.aa2 * sup);
+          cifraTexto.textContent = `al mes piden de media los anuncios por un piso de ${miles(sup)} m²`;
+        }
+        const partes = [`Hoy los anuncios piden ${decimal1(l.aa2)} €/m² al mes: un piso de ${miles(sup)} m² sale por unos ${euros(l.aa2 * sup)}.`];
+        if (max) partes.push(tamanoQueLlega(max / l.aa2));
+        if (contratos) partes.push(`${contratos} Son más baratos porque muchos contratos tienen años: no es lo que vas a encontrar al buscar.`);
+        detalle.textContent = partes.join(' ');
+        fuente.textContent = `Anuncios: índice inmobiliario de Fotocasa (${mesAnuncios}).${l.am ? ' Contratos: SERPAVI 2024, Ministerio de Vivienda.' : ''}`;
       } else {
-        cifra.textContent = euros(l.am);
-        cifraTexto.textContent = 'es el alquiler mediano de un piso';
+        // Sin precio de anuncios (provincias y pocos municipios): solo hay contratos de 2024, y se dice.
+        if (max && l.am2) {
+          cifra.textContent = `${miles(max / l.am2)} m²`;
+          cifraTexto.textContent = 'es lo que daría tu presupuesto al precio mediano de los contratos de 2024; con los anuncios de hoy serán bastantes menos';
+        } else {
+          cifra.textContent = euros(l.am);
+          cifraTexto.textContent = 'era el alquiler mediano de los contratos de 2024';
+        }
+        const partes = contratos ? [contratos] : [];
+        if (max && l.a25 && l.a75 && l.am) {
+          barra.hidden = false;
+          pintaBarra(barra, max, l.a25, l.am, l.a75);
+          if (max < l.a25) partes.push('Tu presupuesto no llega ni a lo que pagaba el 25 % más barato en 2024: hoy te costará mucho encontrar piso a ese precio.');
+          else if (max < l.am) partes.push('Tu presupuesto está por debajo de la mediana de 2024: con los precios de hoy, la oferta será muy escasa.');
+          else if (max < l.a75) partes.push('Tu presupuesto supera la mediana de 2024, pero los anuncios de hoy suelen pedir bastante más: compara en los portales antes de decidir.');
+          else partes.push('Tu presupuesto supera lo que pagaban 3 de cada 4 inquilinos en 2024. Aun así, mira los anuncios: los precios han subido desde entonces.');
+        }
+        partes.push('No tenemos el precio de los anuncios de hoy para este lugar.');
+        detalle.textContent = partes.join(' ');
+        fuente.textContent = 'Contratos de alquiler de 2024 declarados a Hacienda (SERPAVI, Ministerio de Vivienda). Los anuncios de hoy suelen estar bastante por encima.';
       }
-      const partes = [
-        `El alquiler mediano de un piso es de ${euros(l.am)} al mes (${decimal1(l.am2)} €/m²)${l.sup ? `, con ${miles(l.sup)} m² de media` : ''}.`,
-      ];
-      if (max && l.a25 && l.a75 && l.am) {
-        barra.hidden = false;
-        pintaBarra(barra, max, l.a25, l.am, l.a75);
-        if (max < l.a25) partes.push('Tu presupuesto está por debajo de lo que pagan 3 de cada 4 inquilinos: hay poca oferta a ese precio.');
-        else if (max < l.am) partes.push('Tu presupuesto está entre el 25 % más barato y la mitad de los contratos.');
-        else if (max < l.a75) partes.push('Tu presupuesto está por encima de la mitad de los contratos: tienes opciones.');
-        else partes.push('Tu presupuesto supera lo que pagan 3 de cada 4 inquilinos.');
-      }
-      detalle.textContent = partes.join(' ');
-      fuente.textContent = 'Contratos de alquiler de 2024 declarados a Hacienda (SERPAVI, Ministerio de Vivienda). Los precios de los anuncios de hoy pueden ser distintos.';
     } else {
       titulo.textContent = `Comprar en ${nombre}${max ? ` con ${euros(max)}` : ''}`;
-      if (max && l.cm2) {
-        cifra.textContent = `${miles(max / l.cm2)} m²`;
-        cifraTexto.textContent = 'es la superficie que pagas con tu presupuesto al valor tasado medio';
+      const m2 = l.ac2 ?? l.cm2;
+      if (max && m2) {
+        cifra.textContent = `${miles(max / m2)} m²`;
+        cifraTexto.textContent = l.ac2
+          ? `es lo que te da tu presupuesto al precio que piden hoy los anuncios (${euros(l.ac2)}/m²)`
+          : 'es lo que te da tu presupuesto al valor tasado medio';
       } else {
-        cifra.textContent = euros(l.cm2 ? l.cm2 * superficie : null);
-        cifraTexto.textContent = `cuesta de media un piso de ${superficie} m²`;
+        cifra.textContent = euros(m2 ? m2 * superficie : null);
+        cifraTexto.textContent = l.ac2 ? `piden de media los anuncios por un piso de ${superficie} m²` : `se tasa de media un piso de ${superficie} m²`;
       }
-      detalle.textContent = `El valor tasado medio es de ${euros(l.cm2)} por m²: un piso de ${superficie} m² sale por unos ${euros(l.cm2 ? l.cm2 * superficie : null)}. Recuerda sumar los impuestos y gastos de la compra.`;
-      fuente.textContent = 'Valor tasado medio de la vivienda libre del 2.º trimestre de 2026 (Ministerio de Vivienda). Es lo que tasan los bancos, no el precio de los anuncios.';
+      const partes: string[] = [];
+      if (l.ac2) partes.push(`Los anuncios piden ${euros(l.ac2)} por m²: un piso de ${superficie} m² sale por unos ${euros(l.ac2 * superficie)}.`);
+      if (l.cm2) {
+        partes.push(`Los bancos lo tasan de media a ${euros(l.cm2)} por m².`);
+        if (l.ac2 && l.ac2 > l.cm2 * 1.05)
+          partes.push('Como la hipoteca se calcula sobre el menor de los dos (precio o tasación), si pagas el precio del anuncio tendrás que poner más ahorros de tu bolsillo.');
+      }
+      partes.push('Al presupuesto réstale los impuestos y gastos de la compra (alrededor del 10 % en segunda mano).');
+      detalle.textContent = partes.join(' ');
+      fuente.textContent = `${l.ac2 ? `Anuncios: índice inmobiliario de Fotocasa (${mesAnuncios}). ` : ''}Tasación: valor tasado medio de la vivienda libre del 2.º trimestre de 2026 (Ministerio de Vivienda).`;
     }
 
     // Enlaces a los portales
@@ -161,6 +194,15 @@ function iniciar(raiz: HTMLElement) {
     const ficha = $<HTMLAnchorElement>('[data-r-ficha]');
     ficha.href = l.tipo === 'm' ? `/vivienda/${l.s}` : `/provincia/${l.s}`;
     ficha.textContent = l.tipo === 'm' ? `Todos los datos de ${l.n}` : `Todos los datos de la provincia de ${l.n}`;
+  }
+
+  /** Qué tipo de piso cabe en esos metros. */
+  function tamanoQueLlega(m2: number) {
+    if (m2 < 30) return 'Con ese presupuesto no llega para un piso entero normal: mira habitaciones o municipios de alrededor.';
+    if (m2 < 50) return 'Te llega para un estudio o un piso pequeño de 1 dormitorio.';
+    if (m2 < 70) return 'Te llega para un piso de 1 o 2 dormitorios.';
+    if (m2 < 95) return 'Te llega para un piso de 2 o 3 dormitorios de tamaño medio.';
+    return 'Te llega para un piso amplio, de 3 dormitorios o más.';
   }
 
   /** Barra con el 25 %, la mediana y el 75 % de los alquileres y tu presupuesto encima. */

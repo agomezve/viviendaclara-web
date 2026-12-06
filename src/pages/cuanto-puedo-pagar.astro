@@ -7,7 +7,7 @@ import Herramientas from '../components/Herramientas.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
 import Autor from '../components/Autor.astro';
-import { EURIBOR, IMPUESTOS, mesLegible } from '../lib/datos';
+import { EURIBOR, TIPO_HIPOTECAS, IMPUESTOS, mesLegible } from '../lib/datos';
 import { porcentaje } from '../lib/calculos';
 
 const titulo = '¿Cuánto puedo pagar de alquiler o de piso?';
@@ -91,10 +91,10 @@ const preguntas = [
             <div>
               <label for="interes" class="etiqueta">Interés de la hipoteca</label>
               <div class="con-sufijo">
-                <input id="interes" name="interes" type="number" min="0" max="15" step="0.01" inputmode="decimal" class="entrada" value={EURIBOR.valor} />
+                <input id="interes" name="interes" type="number" min="0" max="15" step="0.01" inputmode="decimal" class="entrada" value={TIPO_HIPOTECAS.valor} />
                 <span class="sufijo">% anual</span>
               </div>
-              <span class="ayuda">Por defecto, el Euríbor de {mesLegible(EURIBOR.mes)} ({porcentaje(EURIBOR.valor, 2)}) sin diferencial. Pon el tipo que te ofrezca tu banco.</span>
+              <span class="ayuda">Por defecto, el tipo medio de las hipotecas nuevas en España en {mesLegible(TIPO_HIPOTECAS.mes)} ({porcentaje(TIPO_HIPOTECAS.valor, 2)}, <a href={TIPO_HIPOTECAS.url} rel="noopener">BCE</a>). El Euríbor solo ({porcentaje(EURIBOR.valor, 2)}) no es lo que cobra un banco. Pon el tipo que te ofrezcan.</span>
             </div>
             <div>
               <label for="plazo" class="etiqueta">Plazo</label>

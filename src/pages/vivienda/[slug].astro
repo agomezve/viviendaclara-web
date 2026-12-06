@@ -18,11 +18,14 @@ import {
   comunidad,
   municipiosDe,
   ubicacionesPortales,
+  anuncios,
+  mesAnuncios,
+  TIPO_HIPOTECAS,
   type Municipio,
 } from '../../lib/datos';
 import AYUDAS from '../../data/ayudas.json';
 import { municipioIndexable } from '../../lib/indexables.mjs';
-import { euros, decimal1, decimal2, porcentaje, miles, cuotaITP, describeITP, pctCorto } from '../../lib/calculos';
+import { euros, decimal1, decimal2, porcentaje, miles, cuotaITP, describeITP, pctCorto, cuotaHipoteca } from '../../lib/calculos';
 
 export function getStaticPaths() {
   return MUNICIPIOS.map((m) => ({ params: { slug: m.slug }, props: { m } }));
@@ -38,6 +41,13 @@ const m2 = m.compra.m2!;
 const piso = m2 * SUPERFICIE_REFERENCIA;
 const imp = IMPUESTOS.comunidades[m.ccaa];
 const itp = imp.itp ? cuotaITP(piso, imp.itp) : null;
+// Sueldo que hace falta: alquiler al 30 % de los ingresos netos y cuota de la hipoteca (80 %, 30 años, tipo medio de las hipotecas nuevas) al 35 %.
+const anuncio = anuncios(m.ine);
+const alquilerHoy = anuncio?.alquiler?.m2 ? anuncio.alquiler.m2 * (a?.superficie ?? SUPERFICIE_REFERENCIA) : null;
+const supAlquiler = a?.superficie ?? SUPERFICIE_REFERENCIA;
+const precioCompraHoy = (anuncio?.compra?.m2 ?? m2) * SUPERFICIE_REFERENCIA;
+const cuotaCompra = cuotaHipoteca(Math.min(precioCompraHoy, piso) * 0.8, TIPO_HIPOTECAS.valor, 30);
+const entradaCompra = precioCompraHoy - Math.min(precioCompraHoy, piso) * 0.8 + (imp.itp ? cuotaITP(precioCompraHoy, imp.itp) : precioCompraHoy * 0.1);
 const vsNacional = ((m2 - nacional.m2) / nacional.m2) * 100;
 const vsProvincia = prov.compra.m2 ? ((m2 - prov.compra.m2) / prov.compra.m2) * 100 : null;
 const limiteJoven = AYUDAS.alquilerJoven.rentaMax.vivienda;
@@ -116,7 +126,7 @@ const preguntas = [
     : []),
   {
     q: elegir([`¿Cuánto sueldo hace falta para vivir en ${m.nombre}?`, `¿Qué sueldo necesito para comprar o alquilar en ${m.nombre}?`], 2),
-    a: `La renta neta media por hogar en ${m.nombre} es de ${euros(m.rentaHogar)} al año (INE, ${FUENTES.renta.periodo}). Un piso de ${SUPERFICIE_REFERENCIA} m² equivale a ${decimal1(m.esfuerzoCompraAnios)} años de esa renta${m.esfuerzoAlquilerPct != null ? ` y el alquiler mediano se lleva el ${porcentaje(m.esfuerzoAlquilerPct)}` : ''}.`,
+    a: `${alquilerHoy != null ? `Para alquilar un piso de ${miles(supAlquiler)} m² al precio de los anuncios de hoy (${euros(alquilerHoy)} al mes, Fotocasa, ${mesAnuncios()}) sin dedicarle más del 30 % de lo que ganas, el hogar necesita unos ${euros(alquilerHoy / 0.3)} netos al mes. ` : ''}Para comprar uno de ${SUPERFICIE_REFERENCIA} m² (unos ${euros(precioCompraHoy)}${anuncio?.compra?.m2 ? ' en los anuncios' : ' tasado'}) con una hipoteca del 80 % a 30 años al ${porcentaje(TIPO_HIPOTECAS.valor, 2)}, la cuota sale por ${euros(cuotaCompra)} al mes: hacen falta unos ${euros(cuotaCompra / 0.35)} netos al mes para que no pase del 35 %, y unos ${euros(entradaCompra)} ahorrados para la entrada y los impuestos.${m.rentaHogar != null ? ` La renta neta media por hogar en ${m.nombre} es de ${euros(m.rentaHogar)} al año (${euros(m.rentaHogar / 12)} al mes; INE, ${FUENTES.renta.periodo}).` : ''}`,
   },
   {
     q: elegir([`¿Qué impuestos se pagan al comprar en ${m.nombre}?`, `¿Cuánto se paga de impuestos al comprar piso en ${m.nombre}?`], 3),
