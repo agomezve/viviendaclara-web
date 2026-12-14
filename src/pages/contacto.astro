@@ -2,7 +2,7 @@
 // Ruta: src/pages/contacto.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LegalArticle from '../components/LegalArticle.astro';
-import { SITE, OWNER, CONTACT, LEGAL_UPDATED, pending } from '../config/site';
+import { SITE, OWNER, CONTACT, CONTENT_UPDATED, pending } from '../config/site';
 
 const title = 'Contacto';
 const inputClass =
@@ -25,7 +25,7 @@ const asuntos = [
   <LegalArticle
     title={title}
     lead="¿Has encontrado un error, tienes una sugerencia o quieres ejercer tus derechos sobre tus datos? Escríbenos."
-    updated={LEGAL_UPDATED}
+    updated={CONTENT_UPDATED}
   >
     <div class="not-prose grid gap-4 sm:grid-cols-2">
       <div class="rounded-xl border border-slate-200 bg-slate-50 p-5">
@@ -44,8 +44,8 @@ const asuntos = [
     <h2 id="antes-de-escribir">Antes de escribirnos</h2>
     <ul>
       <li>
-        <strong>Un dato no te cuadra</strong>: los precios son los oficiales del Ministerio de Vivienda y
-        del INE, que son medias y medianas, no el precio de un piso concreto. Si crees que hay un error,
+        <strong>Un dato no te cuadra</strong>: los precios salen del Ministerio de Vivienda, de Hacienda y del
+        índice de Fotocasa, y son medias y medianas, no el precio de un piso concreto. Si crees que hay un error,
         dinos la página y el dato; lo comprobamos con la fuente original.
       </li>
       <li>

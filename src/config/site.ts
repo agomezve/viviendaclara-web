@@ -47,6 +47,8 @@ export const CONTACT = {
 
 /** Fecha de la última revisión de los textos legales. */
 export const LEGAL_UPDATED = '23 de octubre de 2026';
+/** Fecha de las páginas que explican los datos (sobre mí, cómo hacemos este contenido y contacto). */
+export const CONTENT_UPDATED = '14 de diciembre de 2026';
 
 /**
  * Google AdSense. Mismo editor que el resto de webs; cada dominio nuevo hay que añadirlo
