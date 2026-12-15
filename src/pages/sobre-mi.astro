@@ -3,7 +3,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LegalArticle from '../components/LegalArticle.astro';
 import { SITE, OWNER, CONTENT_UPDATED, CHANNEL, CHANNEL_NOTE, CURRENT_PROJECT, PROJECTS, HERRAMIENTAS } from '../config/site';
-import { FUENTES, EURIBOR, IMPUESTOS, MUNICIPIOS, PROVINCIAS, ANUNCIOS, mesAnuncios } from '../lib/datos';
+import { FUENTES, EURIBOR, IMPUESTOS, MUNICIPIOS, PROVINCIAS } from '../lib/datos';
 
 const title = 'Cómo funciona y sobre mí';
 const otherSites = PROJECTS.filter((p) => p.id !== CURRENT_PROJECT && p.id !== 'canal');
@@ -27,7 +27,7 @@ const toc = [
 >
   <LegalArticle
     title={title}
-    lead="Te ayudamos a saber qué casa te puedes permitir, dónde y cuánto cuesta de verdad, con datos oficiales, precios de los anuncios y en un lenguaje que se entiende."
+    lead="Te ayudamos a saber qué casa te puedes permitir, dónde y cuánto cuesta de verdad, con datos oficiales y en un lenguaje que se entiende."
     updated={CONTENT_UPDATED}
     toc={toc}
   >
@@ -35,7 +35,7 @@ const toc = [
     <p>
       Una web gratuita y sin registro con {HERRAMIENTAS.length} herramientas para alquilar o comprar
       vivienda en España. La principal es el buscador: pones lo que puedes pagar y dónde, y te dice qué casa
-      te da para ese dinero según lo que piden hoy los anuncios y te abre los pisos que encajan en Idealista y
+      te da para ese dinero según los precios oficiales y te abre los pisos que encajan en Idealista y
       Fotocasa con los filtros ya puestos. Además tiene calculadoras de hipoteca, gastos de compra, ayudas y
       alquilar o comprar, y fichas de precios de {MUNICIPIOS.length} municipios y {PROVINCIAS.length} provincias.
     </p>
@@ -50,10 +50,6 @@ const toc = [
       <li>
         <strong>Precio del alquiler:</strong> {FUENTES.alquiler.fuente}, año {FUENTES.alquiler.periodo}
         (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">fuente</a>). {FUENTES.alquiler.nota}
-      </li>
-      <li>
-        <strong>Precio de los anuncios:</strong> índice inmobiliario de Fotocasa, {mesAnuncios()}
-        (<a href={ANUNCIOS.url} rel="noopener" target="_blank">fuente</a>). Es lo que se pide hoy por m², no un dato oficial.
       </li>
       <li>
         <strong>Renta de los hogares:</strong> {FUENTES.renta.fuente}, {FUENTES.renta.periodo}
@@ -78,7 +74,7 @@ const toc = [
 
     <h2 id="calculos">Cómo hacemos los cálculos</h2>
     <ul>
-      <li><strong>Metros que te da tu presupuesto:</strong> tu presupuesto dividido entre el precio medio por m² que piden los anuncios del municipio; si no hay ese dato, el oficial.</li>
+      <li><strong>Metros que te da tu presupuesto:</strong> tu presupuesto dividido entre el precio medio por m² del municipio.</li>
       <li><strong>Cuota de la hipoteca:</strong> sistema francés, el que usan casi todos los bancos en España.</li>
       <li><strong>Impuestos:</strong> los tipos generales de cada comunidad, sin reducciones personales (jóvenes, familia numerosa, discapacidad…), que pueden bajarlos.</li>
       <li><strong>Esfuerzo:</strong> años de renta media de un hogar para pagar un piso de 80 m², y parte de esa renta que se va en un alquiler medio.</li>

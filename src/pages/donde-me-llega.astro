@@ -16,7 +16,7 @@ const datos = indiceBuscador();
 const preguntas = [
   {
     q: '¿Cómo se calcula si me llega?',
-    a: `Multiplicamos los metros que necesitas por el precio por m² que piden hoy los anuncios en cada municipio (índice de Fotocasa, ${mesLegible(ANUNCIOS.mes)}). Si el resultado es igual o menor que tu presupuesto, el municipio aparece en la lista. En los pocos municipios sin ese dato usamos el oficial (contratos de alquiler de 2024 o valor tasado) y lo marcamos.`,
+    a: `Multiplicamos los metros que necesitas por el precio oficial por m² de cada municipio: para alquilar, la mediana de los contratos de ${FUENTES.alquiler.periodo} (SERPAVI), y para comprar, el valor tasado medio (${FUENTES.compra.periodo}). Si el resultado es igual o menor que tu presupuesto, el municipio aparece en la lista. Son datos con retraso: los anuncios de hoy suelen pedir algo más.`,
   },
   {
     q: '¿Significa que encontraré piso a ese precio?',
@@ -90,7 +90,7 @@ const preguntas = [
         </div>
       </div>
       <p class="fuente">
-        Precio por m² que piden los anuncios en {mesLegible(ANUNCIOS.mes)} (<a href={ANUNCIOS.url} rel="noopener" target="_blank">índice inmobiliario de Fotocasa</a>). Si un municipio no lo tiene (marcado con «dato oficial»): alquiler, mediana de los contratos de {FUENTES.alquiler.periodo} (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI</a>), y compra, valor tasado medio del {FUENTES.compra.periodo} (<a href={FUENTES.compra.url} rel="noopener" target="_blank">Ministerio de Vivienda</a>). Precio estimado = metros × precio del m².
+        Precio oficial por m²: alquiler, mediana de los contratos de {FUENTES.alquiler.periodo} (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI</a>), y compra, valor tasado medio del {FUENTES.compra.periodo} (<a href={FUENTES.compra.url} rel="noopener" target="_blank">Ministerio de Vivienda</a>). Precio estimado = metros × precio del m².
       </p>
     </div>
 
@@ -156,7 +156,7 @@ const preguntas = [
       const enlaces = tr.querySelectorAll('a');
       enlaces[0].href = `/vivienda/${m.s}`;
       enlaces[0].textContent = m.n;
-      tr.querySelector('span')!.textContent = oficial ? `${m.p} · dato oficial` : m.p;
+      tr.querySelector("span")!.textContent = m.p;
       enlaces[1].href = url;
       return tr;
     });

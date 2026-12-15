@@ -154,7 +154,7 @@ function iniciar(raiz: HTMLElement) {
           else if (max < l.a75) partes.push('Tu presupuesto supera la mediana de 2024, pero los anuncios de hoy suelen pedir bastante más: compara en los portales antes de decidir.');
           else partes.push('Tu presupuesto supera lo que pagaban 3 de cada 4 inquilinos en 2024. Aun así, mira los anuncios: los precios han subido desde entonces.');
         }
-        partes.push('No tenemos el precio de los anuncios de hoy para este lugar.');
+        partes.push('Son contratos de 2024: los alquileres han subido desde entonces.');
         detalle.textContent = partes.join(' ');
         fuente.textContent = 'Contratos de alquiler de 2024 declarados a Hacienda (SERPAVI, Ministerio de Vivienda). Los anuncios de hoy suelen estar bastante por encima.';
       }

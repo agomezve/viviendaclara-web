@@ -22,7 +22,7 @@ const grandes = [...MUNICIPIOS].sort((a, b) => (b.alquiler?.viviendas ?? 0) - (a
 const preguntas = [
   {
     q: '¿De dónde salen los precios?',
-    a: `Los del buscador, del índice inmobiliario de Fotocasa (${mesLegible(ANUNCIOS.mes)}): lo que piden hoy los anuncios. Los oficiales, del Ministerio de Vivienda: el precio de compra es el valor tasado medio de la vivienda libre (${FUENTES.compra.periodo}) y el de alquiler, la mediana de los contratos declarados a Hacienda en ${FUENTES.alquiler.periodo} (SERPAVI). La renta de los hogares es del INE.`,
+    a: `Del Ministerio de Vivienda: el precio de compra es el valor tasado medio de la vivienda libre (${FUENTES.compra.periodo}) y el de alquiler, la mediana de los contratos declarados a Hacienda en ${FUENTES.alquiler.periodo} (SERPAVI). La renta de los hogares es del INE.`,
   },
   {
     q: '¿Los pisos los vendéis o alquiláis vosotros?',
@@ -30,7 +30,7 @@ const preguntas = [
   },
   {
     q: '¿Por qué los anuncios son más caros que los datos oficiales?',
-    a: 'Porque son cosas distintas. Los anuncios son lo que pide el propietario hoy; los datos oficiales son lo que se firmó en los contratos (alquiler) o lo que se tasó para las hipotecas (compra), y llegan con retraso. Por eso el buscador calcula con los anuncios; las fichas de cada municipio muestran sobre todo los datos oficiales, con su periodo.',
+    a: 'Porque son cosas distintas. Los anuncios son lo que pide el propietario hoy; los datos oficiales son lo que se firmó en los contratos (alquiler) o lo que se tasó para las hipotecas (compra), y llegan con retraso. Te sirven para saber si un precio es normal en tu zona: cuenta con que los anuncios de hoy pidan algo más.',
   },
   {
     q: '¿Cuesta algo usar la web?',
@@ -44,10 +44,10 @@ const preguntas = [
     <div aria-hidden="true" class="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-white/10 blur-3xl"></div>
     <div class="relative mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6 lg:pb-16 lg:pt-14">
       <div class="max-w-3xl">
-        <p class="text-sm font-semibold uppercase tracking-wider text-teal-100">Datos con su fuente · Gratis · Sin registrarte</p>
+        <p class="text-sm font-semibold uppercase tracking-wider text-teal-100">Datos oficiales · Gratis · Sin registrarte</p>
         <h1 class="mt-3 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Busca piso con lo que de verdad puedes pagar</h1>
         <p class="mt-4 text-lg leading-relaxed text-teal-50">
-          Pon tu presupuesto y tu ciudad. Te decimos para qué te da según lo que piden hoy los anuncios y abrimos los pisos que encajan en
+          Pon tu presupuesto y tu ciudad. Te decimos para qué te da según los precios oficiales y abrimos los pisos que encajan en
           Idealista y Fotocasa, con los filtros ya puestos.
         </p>
       </div>
@@ -239,7 +239,7 @@ const preguntas = [
           {
             [
               ['Pon lo que puedes pagar', 'Si no lo sabes, la calculadora «¿Cuánto puedo pagar?» lo saca con tu sueldo y tus ahorros.'],
-              ['Mira para qué te da', 'Con los precios de los anuncios de tu ciudad: cuántos metros pagas y si tu presupuesto es bajo, normal o alto.'],
+              ['Mira para qué te da', 'Con los precios oficiales de tu ciudad: cuántos metros pagas y si tu presupuesto es bajo, normal o alto.'],
               ['Abre los pisos que encajan', 'Te llevamos a Idealista y Fotocasa con el precio máximo y los dormitorios ya filtrados.'],
             ].map(([t, d], i) => (
               <li class="flex gap-4">

@@ -21,7 +21,7 @@ const anunciosAlquiler = {
 const preguntas = [
   {
     q: '¿De dónde salen los precios de referencia?',
-    a: `Del Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI) del Ministerio de Vivienda. Recoge los contratos de alquiler de pisos declarados a Hacienda en ${FUENTES.alquiler.periodo}: para cada municipio da el precio por m² que paga el 25 % más barato, la mitad y el 25 % más caro. Como muchos de esos contratos son antiguos, en los municipios grandes lo comparamos también con lo que piden hoy los anuncios (índice de Fotocasa, ${mesLegible(ANUNCIOS.mes)}).`,
+    a: `Del Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI) del Ministerio de Vivienda. Recoge los contratos de alquiler de pisos declarados a Hacienda en ${FUENTES.alquiler.periodo}: para cada municipio da el precio por m² que paga el 25 % más barato, la mitad y el 25 % más caro. Como muchos de esos contratos son antiguos, los anuncios de hoy suelen pedir más.`,
   },
   {
     q: 'Si pago más que la mayoría, ¿es ilegal?',
@@ -88,7 +88,7 @@ const preguntas = [
           </dl>
           <p data-detalle class="mt-4 leading-relaxed text-slate-700"></p>
           <p class="fuente mt-4">
-            Contratos de alquiler de pisos de {FUENTES.alquiler.periodo} declarados a Hacienda (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI, Ministerio de Vivienda</a>). Precio de los anuncios: <a href={ANUNCIOS.url} rel="noopener" target="_blank">índice inmobiliario de Fotocasa</a> ({mesLegible(ANUNCIOS.mes)}), en los municipios grandes.
+            Contratos de alquiler de pisos de {FUENTES.alquiler.periodo} declarados a Hacienda (<a href={FUENTES.alquiler.url} rel="noopener" target="_blank">SERPAVI, Ministerio de Vivienda</a>).
           </p>
         </section>
       </div>
@@ -199,7 +199,7 @@ const preguntas = [
       (viviendas ? `, con ${miles(viviendas)} pisos alquilados en los datos.` : '.') +
       (anuncio
         ? ` Hoy los anuncios piden ${decimal2(anuncio)} €/m² (${anuncios.mes}): ${euros(anuncio * m2)} al mes por ${miles(m2)} m². Los contratos de 2024 incluyen muchos firmados hace años, por eso salen más baratos.`
-        : ' No tenemos el precio de los anuncios de hoy en este municipio: ten en cuenta que los alquileres han subido desde 2024.');
+        : ' Ten en cuenta que los alquileres han subido desde 2024, así que los anuncios de hoy suelen pedir más.');
   }
 
   form.addEventListener('input', calcula);

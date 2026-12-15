@@ -6,6 +6,13 @@
 // Uso: node scripts/anuncios.mjs   (una petición por segundo; se ejecuta a mano cada mes)
 import { readFile, writeFile } from 'node:fs/promises';
 
+// 15-dic-2026: el aviso legal de Fotocasa prohíbe reutilizar su contenido sin autorización por escrito.
+// No se ejecuta hasta tenerla (entonces, FOTOCASA_AUTORIZADO=1 node scripts/anuncios.mjs).
+if (process.env.FOTOCASA_AUTORIZADO !== '1') {
+  console.error('Sin autorización de Fotocasa: no se descargan sus precios.');
+  process.exit(1);
+}
+
 const portales = JSON.parse(await readFile(new URL('../src/data/portales.json', import.meta.url), 'utf8'));
 const DESTINO = new URL('../src/data/anuncios.json', import.meta.url);
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';

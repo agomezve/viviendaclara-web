@@ -16,8 +16,8 @@ const datos = {
   impuestos: IMPUESTOS.comunidades,
   iva: IMPUESTOS.ivaViviendaNueva,
   superficie: SUPERFICIE_REFERENCIA,
-  // Mismo piso para los dos lados: alquiler y compra de SUPERFICIE_REFERENCIA m², al precio de los anuncios de hoy
-  // (Fotocasa). Si falta, el dato oficial: alquiler de los contratos de 2024 por m² y valor tasado.
+  // Mismo piso para los dos lados: alquiler y compra de SUPERFICIE_REFERENCIA m², con los datos oficiales
+  // (el índice de anuncios de Fotocasa está vacío desde el 15-dic): alquiler de los contratos de 2024 por m² y valor tasado.
   ciudades: MUNICIPIOS.map((m) => {
     const an = anuncios(m.ine);
     const am2 = an?.alquiler?.m2 ?? m.alquiler?.m2 ?? null;
@@ -58,7 +58,7 @@ const preguntas = [
           <label for="ciudad" class="etiqueta">Rellenar con los datos de una ciudad (opcional)</label>
           <input id="ciudad" type="text" class="entrada" placeholder="Escribe tu ciudad" spellcheck="false" data-ciudad />
           <ul data-sugerencias hidden class="absolute inset-x-4 top-full z-30 -mt-2 max-h-72 overflow-auto rounded-xl border border-slate-200 bg-white shadow-xl"></ul>
-          <span class="ayuda">Pone el alquiler y el precio de un mismo piso de {SUPERFICIE_REFERENCIA} m² según los anuncios de {mesLegible(ANUNCIOS.mes)} (Fotocasa; si no hay, el dato oficial). Luego puedes cambiarlos.</span>
+          <span class="ayuda">Pone el alquiler y el precio de un mismo piso de {SUPERFICIE_REFERENCIA} m² con los datos oficiales (alquiler de SERPAVI y valor tasado). Luego puedes cambiarlos.</span>
         </div>
 
         <div class="grid gap-4 sm:grid-cols-2">

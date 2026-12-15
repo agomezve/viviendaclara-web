@@ -4,10 +4,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LegalArticle from '../components/LegalArticle.astro';
 import { SITE, OWNER, AUTHOR, CHANNEL, CONTENT_PROCESS, CONTENT_UPDATED } from '../config/site';
-import { FUENTES, EURIBOR, TIPO_HIPOTECAS, ANUNCIOS, mesAnuncios, MUNICIPIOS, SUPERFICIE_REFERENCIA } from '../lib/datos';
+import { FUENTES, EURIBOR, TIPO_HIPOTECAS, MUNICIPIOS, SUPERFICIE_REFERENCIA } from '../lib/datos';
 
 const title = CONTENT_PROCESS.title;
-const conAnuncios = Object.keys(ANUNCIOS.municipios).length;
 
 const toc = [
   { id: 'resumen', title: 'En pocas palabras' },
@@ -29,7 +28,7 @@ const toc = [
 >
   <LegalArticle
     title={title}
-    lead={`${SITE.name} se hace con ayuda de inteligencia artificial y con revisión humana. Los precios, en cambio, no los inventa ni los toca ninguna IA: salen de fuentes oficiales y, los de los anuncios, del índice de Fotocasa.`}
+    lead={`${SITE.name} se hace con ayuda de inteligencia artificial y con revisión humana. Los precios, en cambio, no los inventa ni los toca ninguna IA: son los oficiales.`}
     updated={CONTENT_UPDATED}
     toc={toc}
   >
@@ -37,7 +36,6 @@ const toc = [
     <ul>
       <li>La IA me ayuda a programar la web y a redactar las plantillas de texto.</li>
       <li>Los datos oficiales vienen del Ministerio de Vivienda, de Hacienda y del INE; ninguna IA los escribe ni los modifica.</li>
-      <li>Lo que piden hoy los anuncios viene del índice inmobiliario de Fotocasa, que es un portal privado, no una fuente oficial.</li>
       <li>Los textos de cada municipio y provincia se calculan con esos datos: precios, metros, esfuerzo y comparaciones.</li>
       <li>Cada página indica de qué periodo son las cifras que muestra.</li>
     </ul>
@@ -72,11 +70,6 @@ const toc = [
     <ul>
       <li><strong>Compra:</strong> <a href={FUENTES.compra.url} rel="noopener" target="_blank">{FUENTES.compra.fuente}</a>.</li>
       <li><strong>Alquiler:</strong> <a href={FUENTES.alquiler.url} rel="noopener" target="_blank">{FUENTES.alquiler.fuente}</a>.</li>
-      <li>
-        <strong>Precios de los anuncios:</strong> <a href={ANUNCIOS.url} rel="noopener" target="_blank">índice inmobiliario de Fotocasa</a>,
-        {' '}{mesAnuncios()}. Es el precio medio por m² que piden los anuncios de alquiler y de venta, y lo tenemos para {conAnuncios} de los
-        {' '}{MUNICIPIOS.length} municipios. No es un dato oficial.
-      </li>
       <li><strong>Renta:</strong> <a href={FUENTES.renta.url} rel="noopener" target="_blank">{FUENTES.renta.fuente}</a>.</li>
       <li><strong>Euríbor:</strong> <a href={EURIBOR.url} rel="noopener" target="_blank">{EURIBOR.fuente}</a>.</li>
       <li><strong>Tipo medio de las hipotecas nuevas:</strong> <a href={TIPO_HIPOTECAS.url} rel="noopener" target="_blank">{TIPO_HIPOTECAS.fuente}</a>.</li>
@@ -89,8 +82,8 @@ const toc = [
         emparejar con su código del INE en SERPAVI.
       </li>
       <li>
-        <strong>Para qué te da tu presupuesto</strong>: tu presupuesto ÷ el precio por m² que piden los anuncios de tu municipio. Donde no
-        hay dato de Fotocasa, usamos el oficial.
+        <strong>Para qué te da tu presupuesto</strong>: tu presupuesto ÷ el precio oficial por m² de tu municipio (alquiler de
+        SERPAVI o valor tasado).
       </li>
       <li><strong>Precio de un piso</strong>: valor tasado medio por m² × {SUPERFICIE_REFERENCIA} m², una superficie de referencia.</li>
       <li><strong>Alquiler mediano</strong>: la mediana de los contratos de alquiler de pisos declarados a Hacienda (SERPAVI). El 25 % más barato y más caro son los percentiles 25 y 75.</li>
@@ -105,15 +98,13 @@ const toc = [
     <ul>
       <li>El valor tasado es lo que dicen las tasaciones de las hipotecas, no el precio de los anuncios ni el de cada barrio.</li>
       <li>Si un municipio tiene pocas tasaciones en el trimestre, su cifra puede moverse mucho: lo avisamos en su ficha.</li>
-      <li>El alquiler de SERPAVI es de contratos ya firmados de {FUENTES.alquiler.periodo}; los anuncios de hoy suelen pedir más. Por eso el buscador calcula con los anuncios.</li>
-      <li>El precio de los anuncios es lo que se pide, no lo que se firma al final, y solo recoge los pisos publicados en Fotocasa.</li>
+      <li>El alquiler de SERPAVI es de contratos ya firmados de {FUENTES.alquiler.periodo}; los anuncios de hoy suelen pedir más.</li>
       <li>La renta es la media del municipio: tu caso puede ser muy distinto. Para eso están las calculadoras.</li>
     </ul>
 
     <h2 id="actualizacion">Cada cuánto se actualiza</h2>
     <ul>
       <li><strong>Euríbor</strong>: la web se regenera cada semana y recoge el último dato mensual publicado.</li>
-      <li><strong>Precios de los anuncios</strong>: una vez al mes. Los actuales son de {mesAnuncios()}.</li>
       <li><strong>Valor tasado</strong>: cada trimestre, cuando el Ministerio publica el nuevo valor tasado.</li>
       <li><strong>Alquiler de los contratos (SERPAVI) y renta</strong>: una vez al año, cuando se publican los nuevos datos oficiales.</li>
       <li><strong>Impuestos y ayudas</strong>: se revisan cuando cambia la norma y, como mínimo, cada año.</li>
