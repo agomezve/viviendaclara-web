@@ -280,7 +280,10 @@ const preguntas = [
         <p class="tarjeta"><span class="dato-nombre">Comprar un piso de {SUPERFICIE_REFERENCIA} m²</span><span class="dato-valor">{decimal1(m.esfuerzoCompraAnios)} años</span><span class="text-xs text-slate-500">de renta. Puesto {puesto} de {ranking.length} (1 = el más difícil)</span></p>
         <p class="tarjeta"><span class="dato-nombre">El alquiler mediano se lleva</span><span class="dato-valor">{porcentaje(m.esfuerzoAlquilerPct)}</span><span class="text-xs text-slate-500">de la renta media de un hogar</span></p>
       </div>
-      <a href="/esfuerzo" class="mt-4 inline-block text-sm font-semibold text-teal-700 hover:underline">Ver el ranking completo →</a>
+      <p class="mt-4 flex flex-wrap gap-4">
+        <a href="/esfuerzo" class="text-sm font-semibold text-teal-700 hover:underline">Ver el ranking completo →</a>
+        <a href="/indice-precios-vivienda" class="text-sm font-semibold text-teal-700 hover:underline">Cuánto sube la vivienda en cada comunidad (índice del INE) →</a>
+      </p>
     </section>
 
     <section aria-labelledby="titulo-analisis" class="tarjeta">
